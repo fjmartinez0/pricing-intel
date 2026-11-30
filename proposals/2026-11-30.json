@@ -1,0 +1,159 @@
+{
+  "run_date": "2026-11-30",
+  "searches_run": 66,
+  "searches_by_country": { "Canada": 25, "Colombia": 20, "United States": 21 },
+  "watchlist_checked": ["Shopify", "Lightspeed", "Coveo", "Nuvei", "Wealthsimple", "Clio", "Unity", "Electronic Arts Montreal", "Ubisoft", "Autodesk", "Bancolombia", "Davivienda", "Nubank Colombia", "Addi", "Bold", "Mastercard", "Visa", "Twilio", "Salesforce", "Microsoft", "Adobe", "Atlassian", "ServiceNow"],
+  "new_opportunities": [
+    {
+      "company": "Kraft Heinz Canada", "title": "Manager, Revenue Growth Management (RGM)", "business_unit": "Canada: Finance - RGM & Sales (Revenue Management)", "category": "RGM",
+      "country": "Canada", "city": "Toronto", "location_note": "Toronto - Queen's Quay - Headquarters",
+      "work_mode": "Hybrid", "work_model": "Hybrid, 3 days/week", "salary_advertised": "$96,200.00 - $120,200.00 (new hire base salary range; currency not stated), plus performance-based bonus eligibility",
+      "employer_posting_date": "2026-10-26", "official_url": "https://jobs.kraftheinz.com/careers/job/1970324837570675", "secondary_url": null, "requisition_id": "R-107995",
+      "summary": "Leads pricing, promotion, assortment and mix workstreams across Canadian categories and customers, including margin analysis (pricing, inflation, trade), post-pricing and post-promotion reviews, AOP scenario work and coaching analysts.",
+      "pricing_focus": "CPG RGM: pricing, promo, mix and trade investment in Canada",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope", "scope_note": "Re-proposed. On 2026-11-27 the merge logged it as a duplicate of JOB-0166 (Saputo) only because both shared the generic secondary URL upclear.com/cpgjobs/; it is a different company and req. Eightfold API t_create 2026-10-26, re-read 2026-11-30. Strategy record STR-0114 already exists for it.", "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Bimbo Canada", "title": "Analyst, Revenue Growth Management", "business_unit": "Sales – Revenue Growth Management", "category": "RGM",
+      "country": "Canada", "city": "Etobicoke", "location_note": "Etobicoke (Toronto), ON",
+      "work_mode": "Unknown", "work_model": "Not stated", "salary_advertised": "$61,000 to $84,000 annually, excluding discretionary bonus and benefits",
+      "employer_posting_date": null, "official_url": "https://canadabread.catsone.com/careers/35472/jobs/16860627-Analyst-Revenue-Growth-Management", "secondary_url": null, "requisition_id": "16860627",
+      "summary": "Analyzes categories, customers and channels (price elasticity, margins), measures trade promotion ROI, builds pricing/promo dashboards and recommends pricing and promotion strategies.",
+      "pricing_focus": "Bakery CPG RGM analytics: elasticity, promo ROI",
+      "level_band": "analyst", "level": "Analyst",
+      "scope_fit": "in_scope", "scope_note": "Re-proposed. On 2026-11-27 the merge logged it as a duplicate of JOB-0166 only because of the shared generic secondary URL upclear.com/cpgjobs/. Entry level (0–2 years). The catsone page still shows an Apply Now button on 2026-11-30 but no date (UpClear listed it as posted Oct 8). Strategy record STR-0115 exists.", "strategy_confidence": "Low"
+    },
+    {
+      "company": "Atlassian", "title": "Principal Product Manager, Usage Based Pricing", "business_unit": "Product (usage-based pricing / monetization)", "category": "Pricing",
+      "country": "United States", "city": "San Francisco", "location_note": "Listed for San Francisco, CA; pay ranges also given for US Zones B and C",
+      "work_mode": "Unknown", "work_model": "Flexible: work from an office, from home, or a combination (Atlassian's standard wording)", "salary_advertised": "USD 197,100–257,325 per year plus equity (US Zone A); Zone B $177,390–$231,593; Zone C $163,593–$213,580",
+      "employer_posting_date": "2026-10-29", "official_url": "https://www.atlassian.com/company/careers/details/26958", "secondary_url": "https://jobs.anitab.org/companies/atlassian/jobs/98413390-principal-product-manager-usage-based-pricing", "requisition_id": "26958",
+      "summary": "Owns strategy and roadmap for a usage-based pricing domain (allowances and entitlements, admin spend controls, usage visibility, metering and enforcement) as Atlassian moves from per-seat to usage-based monetization, and brings recommendations to CPO/CFO/CMO forums.",
+      "pricing_focus": "SaaS shift from per-seat to hybrid seat-plus-usage pricing for Rovo AI and platform meters",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope", "scope_note": "Senior IC product role with pricing as the explicit core; 8+ years in PM including monetization, pricing, billing or platform products. Date and details from the Getro (AnitaB.org) job-level copy, which links to join.atlassian.com/jobs/26958; the Atlassian careers page renders navigation only for automated fetches.", "strategy_confidence": "Medium"
+    },
+    {
+      "company": "The Campbell's Company", "title": "Manager, RGM Strategy - Salty", "business_unit": "Snacks division – Revenue Growth Management (Salty snacks)", "category": "RGM",
+      "country": "United States", "city": "Camden", "location_note": "Camden, NJ",
+      "work_mode": "Unknown", "work_model": "Not stated", "salary_advertised": "Not stated",
+      "employer_posting_date": null, "official_url": "https://careers.thecampbellscompany.com/manager-rgm-strategy-salty/job/CB7EA5F7A3E371B90B6F780BA4888C75", "secondary_url": null, "requisition_id": null,
+      "summary": "Day-to-day RGM partner for assigned salty-snack brands and sub-categories, building pricing and price-pack architecture recommendations from willingness-to-pay research, elasticity analysis, competitive intelligence and margin targets with Brand, Customer Strategy, Sales and Finance.",
+      "pricing_focus": "CPG snacks pricing and price-pack architecture",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope", "scope_note": "UpClear's CPG board lists it as posted Nov 4 (year not shown); no exact date on an employer page. The Campbell's careers page returned 404 to automated fetches today, so details come from the search-indexed text of that page; the checker should confirm it is live. US CPG role, so no strategy analysis.", "strategy_confidence": "Low"
+    },
+    {
+      "company": "Lyft", "title": "Director, Bid Strategy & Pricing", "business_unit": "Lyft Urban Solutions (bikeshare) – Commercial Strategy & Delivery", "category": "Pricing",
+      "country": "Canada", "city": "Montreal", "location_note": "Montreal office; a French twin posting 'Directeur(trice), Appels d'offres, Stratégie et tarification' exists (Greenhouse 8923735002)",
+      "work_mode": "Hybrid", "work_model": "Hybrid: in the Montreal office at least 3 days per week (Mondays, Wednesdays, Thursdays); up to 4 weeks per year from anywhere", "salary_advertised": "CAD $182,000 to CAD $227,000 base, not inclusive of potential equity, bonus or benefits",
+      "employer_posting_date": "2026-10-29", "official_url": "https://app.careerpuck.com/job-board/lyft/job/8922700002?gh_jid=8922700002", "secondary_url": null, "requisition_id": "111310",
+      "summary": "Deputy to the Head of Commercial Strategy & Delivery at Lyft Urban Solutions; leads pricing policy, BI and demand planning, bid/no-bid decisions, win themes and pricing position on city bikeshare tenders, with financial models that keep each bid above margin thresholds, and manages the bid team.",
+      "pricing_focus": "B2G tender pricing and margin governance for bikeshare systems",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "borderline", "scope_note": "Title says Pricing and the role owns pricing policy and bid pricing, but much of the mandate is bid/capture management (12+ years in bid, capture, commercial or BD roles; APMP/Shipley preferred). Greenhouse first_published 2026-10-29; the official URL is the absolute_url returned by Lyft's Greenhouse API. French and English fluency required.", "strategy_confidence": "Low"
+    }
+  ],
+  "url_updates": [],
+  "strategy_updates": [
+    {
+      "id": null, "company": "Atlassian", "business_unit": "Product (usage-based pricing / monetization)",
+      "pricing_theme": "Moving from pure per-seat licensing to a hybrid seat-plus-usage model, with metered Rovo AI credits and automation and the Teamwork Collection bundle as the main AI monetization vehicle.",
+      "current_model": "Per-user cloud subscriptions by edition, plus the Teamwork Collection bundle. Management said on the Q1 FY27 call that each edition upgrade gives 2–3x more Rovo credits and the Teamwork Collection 10x more; usage-based billing for metered capabilities (Rovo credits, automation steps and other platform allowances) starts in December 2026.",
+      "industry": "Software",
+      "posting_evidence": [
+        "Principal Product Manager, Usage Based Pricing; San Francisco (flexible work); posted 2026-10-29; USD 197,100–257,325 plus equity (Zone A).",
+        "Owns one usage-based pricing domain: allowances and entitlements, admin spend controls, usage visibility, or metering and enforcement.",
+        "Posting frames the work as Atlassian's move away from per-seat licensing toward usage-based monetization for Rovo and platform meters.",
+        "Calls out hard decisions such as default-on versus default-off, enforcement timing and notice periods, tracked through metrics like allowance headroom, unplanned overage rates and trust signals.",
+        "Brings analysis to CPO, CFO and CMO forums; 8+ years of PM experience owning monetization, pricing, billing or platform products."
+      ],
+      "news": [
+        { "date": "2026-11-05", "summary": "On its Q1 FY27 call Atlassian reported revenue up 24% to $1.8B and cloud revenue up 31%; the CEO called the Teamwork Collection (10x more credits, 3,000+ customers upgraded) the main AI monetization vehicle and said December usage-based features are not expected to be a meaningful near-term revenue driver.", "source": "Yahoo Finance (GuruFocus earnings call highlights)", "url": "https://finance.yahoo.com/markets/stocks/articles/atlassian-corp-team-q1-2027-052041315.html" },
+        { "date": "2026-09-10", "summary": "Atlassian announced usage-based pricing on September 1, 2026, with billing from December 3, 2026: cloud plans include monthly allowances for metered capabilities (Rovo credits, automation steps, Bitbucket and Assets), collections get up to 10x higher allowances, and overage can be handled through upgrades, prepaid packs or pay-as-you-go with admin limits and 80%/100% alerts.", "source": "Seibert Group", "url": "https://us.seibert.group/blog/atlassian-usage-based-pricing" }
+      ],
+      "interpretation": "Atlassian appears to be using metering mainly to steer customers up its edition ladder and into the Teamwork Collection rather than to earn overage revenue now; management told investors not to expect meaningful usage revenue in FY27. That makes the hard part of this role about trust and enforcement design (defaults, notice, spend controls), which the posting stresses, more than price-point setting. Why now (inference): December 3 is when billing starts, so the first enforcement cycle and its customer reaction will land early in the new hire's tenure. The role is likely judged on adoption and upgrade conversion with low unplanned overage and few complaints, not on short-term revenue.",
+      "open_questions": [
+        "Which usage-pricing domain would this PM own, and how is it split with the billing and integrations PM roles?",
+        "What customer reaction followed the December 3 start of enforcement, and has any default (such as extra usage on by default) been changed since?",
+        "How are allowances and overage decided between Product, Finance and the pricing strategy team?"
+      ],
+      "caveat": "Plan allowances and overage rates come from partner summaries and earnings-call coverage, not from Atlassian's own pricing page, which was not read today.",
+      "confidence": "Medium",
+      "linked_job_refs": ["new:2"]
+    },
+    {
+      "id": null, "company": "Lyft", "business_unit": "Lyft Urban Solutions (bikeshare) – Commercial Strategy & Delivery",
+      "pricing_theme": "Building disciplined tender pricing and bid/no-bid governance for city bikeshare contracts so that wins meet margin thresholds.",
+      "current_model": null,
+      "industry": "Mobility / Bikeshare equipment and services",
+      "posting_evidence": [
+        "Director, Bid Strategy & Pricing; Montreal, hybrid 3 days/week; CAD 182,000–227,000 base; first published 2026-10-29 (req 111310), with a French twin posting.",
+        "Deputy to the Head of Commercial Strategy & Delivery; leads the Commercial Strategy & Demand Planning Manager plus bid managers, specialists and coordinators.",
+        "Owns pricing policy, BI and demand planning, gated pre-tender capture, bid/no-bid recommendations and pricing position set at bid kickoff.",
+        "Builds and challenges bid financial models so every bid meets margin thresholds; 12+ years in bid, capture, commercial or BD roles, APMP/Shipley preferred.",
+        "The Montreal team designs, builds and supports bikes and station technology (Bixi named) for cities worldwide."
+      ],
+      "news": [],
+      "interpretation": "From the posting alone (inference), Lyft Urban Solutions seems to be professionalizing how it prices public tenders: a gated bid/no-bid process, margin thresholds and a pricing policy owned by one director. That points to a push for profitable wins over volume in a market where cities award long multi-year contracts through competitive tenders. The pricing work here is about deal economics and tender positioning, not consumer or dynamic pricing. Candidates from bid management will find it a closer fit than those from pricing strategy alone.",
+      "open_questions": [
+        "What share of the director's time goes to pricing policy and models versus running bids?",
+        "What margin thresholds apply today, and has the business recently lost or walked away from tenders on price?",
+        "How does pricing for hardware, software and operations differ across bundled bids?"
+      ],
+      "caveat": "No pricing-related news from the last three months was found; the analysis rests only on the posting.",
+      "confidence": "Low",
+      "linked_job_refs": ["new:4"]
+    },
+    {
+      "id": "STR-0114", "company": "Kraft Heinz Canada", "business_unit": "Canada: Finance - RGM & Sales (Revenue Management)",
+      "pricing_theme": "Investing in price selectively while managing pricing, promotion and mix to protect margin as North American volumes decline.",
+      "current_model": "Branded CPG sold through retailers; price realized through list price and trade/promotion. Kraft Heinz's Q3 2026 release reports North America price down 0.8 points and volume/mix down 2.4 points. No published prices.",
+      "industry": "CPG",
+      "posting_evidence": [
+        "Manager, Revenue Growth Management (RGM); Toronto Queen's Quay HQ; hybrid 3 days/week; $96,200–$120,200 base plus bonus; req R-107995, created 2026-10-26.",
+        "Department 'Revenue Management', business unit 'Canada: Finance - RGM & Sales', so the team sits in Finance and partners with Sales.",
+        "Leads pricing, promotion, assortment and mix workstreams, margin analysis covering pricing, inflation and trade investment, and post-pricing and post-promotion reviews.",
+        "Supports strategic planning and AOP with scenario analysis; sets priorities for and coaches analysts; tools named: Nielsen, Power BI, Tableau, AI tools."
+      ],
+      "news": [
+        { "date": "2026-11-04", "summary": "Kraft Heinz's Q3 2026 release reported organic net sales down 1.1% with flat price overall; North America organic sales fell 3.2% with price down 0.8 points and volume/mix down 2.4 points, the full-year plan includes about $700 million of incremental investment versus 2025, and work on separating into two companies is paused.", "source": "Kraft Heinz", "url": "https://news.kraftheinzcompany.com/press-releases-details/2026/Kraft-Heinz-Reports-Third-Quarter-2026-Results-Updates-2026-Full-Year-Outlook/default.aspx" }
+      ],
+      "interpretation": "With North American price negative and volumes falling, Kraft Heinz appears to be putting money back into price and promotion; its full-year outlook includes about $700 million of incremental investment versus 2025, though the release does not split how much goes to price. A Canadian RGM manager inside Finance would likely be judged on whether those investments earn back volume and margin, through post-event reviews, mix and trade ROI. Inference: the role is more about disciplined trade and price-pack decisions with Canadian retailers than about list-price increases. The paused separation may leave the reporting structure uncertain.",
+      "open_questions": [
+        "How much of Kraft Heinz's North American price investment is being applied in Canada, and in which categories?",
+        "Does Canadian RGM own price and trade decisions, or does it recommend to Sales and the US-led category teams?",
+        "How will the paused separation affect which company the Canadian business and this team sit in?"
+      ],
+      "caveat": "Company results are reported for North America as one segment; nothing found today is specific to Canada.",
+      "confidence": "Medium",
+      "linked_job_refs": ["new:0"]
+    },
+    {
+      "id": "STR-0115", "company": "Bimbo Canada", "business_unit": "Sales – Revenue Growth Management",
+      "pricing_theme": "Using price/mix and promotion ROI analytics to grow bakery net sales while volumes stay soft.",
+      "current_model": null,
+      "industry": "CPG",
+      "posting_evidence": [
+        "Analyst, Revenue Growth Management; Etobicoke, ON; $61,000–$84,000 plus discretionary bonus; posted on Bimbo Canada's catsone careers site (UpClear dates it Oct 8); Apply button still live 2026-11-30.",
+        "Sits in Sales; analyzes categories, customers and channels including price elasticity and margins.",
+        "Builds sales, pricing and promotion dashboards, measures trade promotion ROI and recommends pricing and promotion strategies.",
+        "Entry level (0–2 years); Excel/PowerPoint, Power BI and Nielsen as assets; asks for use of AI tools for forecasting."
+      ],
+      "news": [
+        { "date": "2026-10-26", "summary": "ESM Magazine reported that Grupo Bimbo's Q3 2026 North America net sales rose 1.0% excluding FX, the region's third straight quarter of growth, with adjusted EBITDA margin up 40 bp to 10.8%; group organic sales growth of 3.6% was helped by favourable price mix.", "source": "ESM Magazine", "url": "https://www.esmmagazine.com/a-brands/grupo-bimbo-q3-2026-driven-by-margin-and-organic-growth-324469" }
+      ],
+      "interpretation": "Grupo Bimbo's North American recovery is coming from margin and price/mix more than volume, and hiring a junior RGM analyst in Canadian Sales fits that pattern (inference). The posting's focus on elasticity, promo ROI and dashboards suggests the Canadian team is building routine measurement rather than setting strategy. The role is a learning seat in a CPG RGM team, not a decision-making one.",
+      "open_questions": [
+        "How large is the Canadian RGM team, and who does the analyst report to?",
+        "Is pricing set in Canada or by Bimbo Bakeries USA / the North America organization?"
+      ],
+      "caveat": "News covers Grupo Bimbo's North America segment as a whole, not Canada, and Bimbo Canada's own pricing model is not published.",
+      "confidence": "Low",
+      "linked_job_refs": ["new:1"]
+    }
+  ],
+  "people": [],
+  "notes": "Flag for the merge script: on 2026-11-27 Kraft Heinz Canada (R-107995) and Bimbo Canada (16860627) were logged as DUPLICATE JOB-0166 only because all three shared the generic secondary_url https://upclear.com/cpgjobs/; both are re-proposed here with secondary_url null, and STR-0114/STR-0115 are resubmitted to link to them instead of JOB-0166. Other checks: ServiceNow JB0076449 (JOB tracked as 'Director, Pricing and Packaging Strategy - Employee Experience Group') is now titled 'Director, Packaging & Monetization Strategy - Employee Experience Group' (same ref, still active, released 2026-11-13); not a new role. No new Colombia roles passed the rules today (elempleo lists are freight, costing or already tracked; Mastercard Bogotá Pricing Assurance removed May 2026; Barry Callebaut LATAM Pricing Director is São Paulo only). No official links found for unable_to_verify leads (Arterra R-13508, Duravent, L'Oréal, Applus, Postobón)."
+}

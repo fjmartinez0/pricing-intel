@@ -3899,7 +3899,7 @@
     "company": "Kraft Heinz Canada",
     "business_unit": "Canada: Finance - RGM & Sales (Revenue Management)",
     "baseline_date": "2026-11-27",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-30",
     "pricing_theme": "Investing in price selectively while managing pricing, promotion and mix to protect margin as North American volumes decline.",
     "current_model": "Branded CPG sold through retailers; price realized through list price and trade/promotion. Kraft Heinz's Q3 2026 release reports North America price down 0.8 points and volume/mix down 2.4 points. No published prices.",
     "posting_evidence": [
@@ -3914,6 +3914,12 @@
         "summary": "Kraft Heinz's Q3 2026 release reported organic net sales down 1.1% with flat price overall; North America price was down 0.8 points and volume/mix down 2.4 points (declines in meats, sauces and refreshment beverages), and work on separating into two companies is paused.",
         "source": "Kraft Heinz",
         "url": "https://news.kraftheinzcompany.com/press-releases-details/2026/Kraft-Heinz-Reports-Third-Quarter-2026-Results-Updates-2026-Full-Year-Outlook/default.aspx"
+      },
+      {
+        "date": "2026-11-04",
+        "summary": "Kraft Heinz's Q3 2026 release reported organic net sales down 1.1% with flat price overall; North America organic sales fell 3.2% with price down 0.8 points and volume/mix down 2.4 points, the full-year plan includes about $700 million of incremental investment versus 2025, and work on separating into two companies is paused.",
+        "source": "Kraft Heinz",
+        "url": "https://news.kraftheinzcompany.com/press-releases-details/2026/Kraft-Heinz-Reports-Third-Quarter-2026-Results-Updates-2026-Full-Year-Outlook/default.aspx"
       }
     ],
     "interpretation": "With North American price negative and volumes falling, Kraft Heinz appears to be putting money back into price and promotion; its full-year outlook includes about $700 million of incremental investment versus 2025, though the release does not split how much goes to price. A Canadian RGM manager inside Finance would likely be judged on whether those investments earn back volume and margin, through post-event reviews, mix and trade ROI. Inference: the role is more about disciplined trade and price-pack decisions with Canadian retailers than about list-price increases. The paused separation may leave the reporting structure uncertain.",
@@ -3925,7 +3931,8 @@
     "caveat": "Company results are reported for North America as one segment; nothing found today is specific to Canada.",
     "confidence": "Medium",
     "linked_job_ids": [
-      "JOB-0166"
+      "JOB-0166",
+      "JOB-0170"
     ],
     "industry": "CPG",
     "analysis_status": "analyzed"
@@ -3935,11 +3942,11 @@
     "company": "Bimbo Canada",
     "business_unit": "Sales – Revenue Growth Management",
     "baseline_date": "2026-11-27",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-30",
     "pricing_theme": "Using price/mix and promotion ROI analytics to grow bakery net sales while volumes stay soft.",
     "current_model": null,
     "posting_evidence": [
-      "Analyst, Revenue Growth Management; Etobicoke, ON; $61,000–$84,000 plus discretionary bonus; posted on Bimbo Canada's catsone careers site (UpClear dates it Oct 8).",
+      "Analyst, Revenue Growth Management; Etobicoke, ON; $61,000–$84,000 plus discretionary bonus; posted on Bimbo Canada's catsone careers site (UpClear dates it Oct 8); Apply button still live 2026-11-30.",
       "Sits in Sales; analyzes categories, customers and channels including price elasticity and margins.",
       "Builds sales, pricing and promotion dashboards, measures trade promotion ROI and recommends pricing and promotion strategies.",
       "Entry level (0–2 years); Excel/PowerPoint, Power BI and Nielsen as assets; asks for use of AI tools for forecasting."
@@ -3948,6 +3955,12 @@
       {
         "date": "2026-10-26",
         "summary": "ESM Magazine reported that Grupo Bimbo's Q3 2026 North America net sales rose 1.0% excluding FX, the region's third straight quarter of growth, with adjusted EBITDA margin up 40 bp to 10.8%; group organic sales were helped by favourable price mix.",
+        "source": "ESM Magazine",
+        "url": "https://www.esmmagazine.com/a-brands/grupo-bimbo-q3-2026-driven-by-margin-and-organic-growth-324469"
+      },
+      {
+        "date": "2026-10-26",
+        "summary": "ESM Magazine reported that Grupo Bimbo's Q3 2026 North America net sales rose 1.0% excluding FX, the region's third straight quarter of growth, with adjusted EBITDA margin up 40 bp to 10.8%; group organic sales growth of 3.6% was helped by favourable price mix.",
         "source": "ESM Magazine",
         "url": "https://www.esmmagazine.com/a-brands/grupo-bimbo-q3-2026-driven-by-margin-and-organic-growth-324469"
       }
@@ -3960,7 +3973,8 @@
     "caveat": "News covers Grupo Bimbo's North America segment as a whole, not Canada, and Bimbo Canada's own pricing model is not published.",
     "confidence": "Low",
     "linked_job_ids": [
-      "JOB-0166"
+      "JOB-0166",
+      "JOB-0171"
     ],
     "industry": "CPG",
     "analysis_status": "analyzed"
@@ -4000,6 +4014,79 @@
       "JOB-0167"
     ],
     "industry": "Software",
+    "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0117",
+    "company": "Atlassian",
+    "business_unit": "Product (usage-based pricing / monetization)",
+    "baseline_date": "2026-11-30",
+    "last_updated": "2026-11-30",
+    "pricing_theme": "Moving from pure per-seat licensing to a hybrid seat-plus-usage model, with metered Rovo AI credits and automation and the Teamwork Collection bundle as the main AI monetization vehicle.",
+    "current_model": "Per-user cloud subscriptions by edition, plus the Teamwork Collection bundle. Management said on the Q1 FY27 call that each edition upgrade gives 2–3x more Rovo credits and the Teamwork Collection 10x more; usage-based billing for metered capabilities (Rovo credits, automation steps and other platform allowances) starts in December 2026.",
+    "posting_evidence": [
+      "Principal Product Manager, Usage Based Pricing; San Francisco (flexible work); posted 2026-10-29; USD 197,100–257,325 plus equity (Zone A).",
+      "Owns one usage-based pricing domain: allowances and entitlements, admin spend controls, usage visibility, or metering and enforcement.",
+      "Posting frames the work as Atlassian's move away from per-seat licensing toward usage-based monetization for Rovo and platform meters.",
+      "Calls out hard decisions such as default-on versus default-off, enforcement timing and notice periods, tracked through metrics like allowance headroom, unplanned overage rates and trust signals.",
+      "Brings analysis to CPO, CFO and CMO forums; 8+ years of PM experience owning monetization, pricing, billing or platform products."
+    ],
+    "news": [
+      {
+        "date": "2026-11-05",
+        "summary": "On its Q1 FY27 call Atlassian reported revenue up 24% to $1.8B and cloud revenue up 31%; the CEO called the Teamwork Collection (10x more credits, 3,000+ customers upgraded) the main AI monetization vehicle and said December usage-based features are not expected to be a meaningful near-term revenue driver.",
+        "source": "Yahoo Finance (GuruFocus earnings call highlights)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/atlassian-corp-team-q1-2027-052041315.html"
+      },
+      {
+        "date": "2026-09-10",
+        "summary": "Atlassian announced usage-based pricing on September 1, 2026, with billing from December 3, 2026: cloud plans include monthly allowances for metered capabilities (Rovo credits, automation steps, Bitbucket and Assets), collections get up to 10x higher allowances, and overage can be handled through upgrades, prepaid packs or pay-as-you-go with admin limits and 80%/100% alerts.",
+        "source": "Seibert Group",
+        "url": "https://us.seibert.group/blog/atlassian-usage-based-pricing"
+      }
+    ],
+    "interpretation": "Atlassian appears to be using metering mainly to steer customers up its edition ladder and into the Teamwork Collection rather than to earn overage revenue now; management told investors not to expect meaningful usage revenue in FY27. That makes the hard part of this role about trust and enforcement design (defaults, notice, spend controls), which the posting stresses, more than price-point setting. Why now (inference): December 3 is when billing starts, so the first enforcement cycle and its customer reaction will land early in the new hire's tenure. The role is likely judged on adoption and upgrade conversion with low unplanned overage and few complaints, not on short-term revenue.",
+    "open_questions": [
+      "Which usage-pricing domain would this PM own, and how is it split with the billing and integrations PM roles?",
+      "What customer reaction followed the December 3 start of enforcement, and has any default (such as extra usage on by default) been changed since?",
+      "How are allowances and overage decided between Product, Finance and the pricing strategy team?"
+    ],
+    "caveat": "Plan allowances and overage rates come from partner summaries and earnings-call coverage, not from Atlassian's own pricing page, which was not read today.",
+    "confidence": "Medium",
+    "linked_job_ids": [
+      "JOB-0172"
+    ],
+    "industry": "Software",
+    "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0118",
+    "company": "Lyft",
+    "business_unit": "Lyft Urban Solutions (bikeshare) – Commercial Strategy & Delivery",
+    "baseline_date": "2026-11-30",
+    "last_updated": "2026-11-30",
+    "pricing_theme": "Building disciplined tender pricing and bid/no-bid governance for city bikeshare contracts so that wins meet margin thresholds.",
+    "current_model": null,
+    "posting_evidence": [
+      "Director, Bid Strategy & Pricing; Montreal, hybrid 3 days/week; CAD 182,000–227,000 base; first published 2026-10-29 (req 111310), with a French twin posting.",
+      "Deputy to the Head of Commercial Strategy & Delivery; leads the Commercial Strategy & Demand Planning Manager plus bid managers, specialists and coordinators.",
+      "Owns pricing policy, BI and demand planning, gated pre-tender capture, bid/no-bid recommendations and pricing position set at bid kickoff.",
+      "Builds and challenges bid financial models so every bid meets margin thresholds; 12+ years in bid, capture, commercial or BD roles, APMP/Shipley preferred.",
+      "The Montreal team designs, builds and supports bikes and station technology (Bixi named) for cities worldwide."
+    ],
+    "news": [],
+    "interpretation": "From the posting alone (inference), Lyft Urban Solutions seems to be professionalizing how it prices public tenders: a gated bid/no-bid process, margin thresholds and a pricing policy owned by one director. That points to a push for profitable wins over volume in a market where cities award long multi-year contracts through competitive tenders. The pricing work here is about deal economics and tender positioning, not consumer or dynamic pricing. Candidates from bid management will find it a closer fit than those from pricing strategy alone.",
+    "open_questions": [
+      "What share of the director's time goes to pricing policy and models versus running bids?",
+      "What margin thresholds apply today, and has the business recently lost or walked away from tenders on price?",
+      "How does pricing for hardware, software and operations differ across bundled bids?"
+    ],
+    "caveat": "No pricing-related news from the last three months was found; the analysis rests only on the posting.",
+    "confidence": "Low",
+    "linked_job_ids": [
+      "JOB-0174"
+    ],
+    "industry": "Mobility / Bikeshare equipment and services",
     "analysis_status": "analyzed"
   }
 ]
