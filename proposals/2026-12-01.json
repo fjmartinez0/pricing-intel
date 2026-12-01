@@ -1,0 +1,147 @@
+{
+  "run_date": "2026-12-01",
+  "searches_run": 62,
+  "searches_by_country": { "Canada": 26, "Colombia": 19, "United States": 17 },
+  "watchlist_checked": [
+    "Bell", "Rogers", "Telus", "Videotron / Quebecor", "Cogeco", "Air Canada", "Air Transat", "Via Rail", "Bombardier", "CAE",
+    "Claro Colombia", "Movistar Colombia", "Tigo", "Avianca", "LATAM Airlines Colombia", "GHL Hoteles", "Grupo Aval", "Siigo",
+    "Datadog", "Snowflake", "MongoDB", "HubSpot", "Okta", "Cloudflare"
+  ],
+  "new_opportunities": [
+    {
+      "company": "Rogers", "title": "Manager, Hardware Pricing", "business_unit": "Wireless – Hardware (device) Pricing", "category": "Pricing",
+      "country": "Canada", "city": "Toronto", "location_note": "333 Bloor Street East, Toronto; Calgary, AB is also listed as a location",
+      "work_mode": "In person", "work_model": "All Corporate Employees are expected to work onsite; weekend work as needed", "salary_advertised": "Not stated",
+      "employer_posting_date": "2026-11-18", "official_url": "https://jobs.rogers.com/job/Toronto-Manager%2C-Hardware-Pricing-ON/1451856100/", "secondary_url": null, "requisition_id": "345236",
+      "summary": "Develops above- and below-the-line wireless hardware (device) pricing strategies, including acquisition pricing for specific segments, maintains hardware price charts, plans profitable promotions and presents pricing proposals and performance updates to leadership.",
+      "pricing_focus": "Telecom device pricing, acquisition offers and promotions",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope", "scope_note": "Date taken from the jobs.rogers.com search list (the job page shows no date). Different job ID from JOB-0116 (1442001900) and JOB-0044 (1436762200), so it is not a retitle of those.", "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Cogeco", "title": "Analyst, Pricing- Consumer Market", "business_unit": "Consumer Market – Pricing (Marketing)", "category": "Pricing",
+      "country": "Canada", "city": "Burlington", "location_note": "Burlington, Ontario",
+      "work_mode": "Unknown", "work_model": "Not stated", "salary_advertised": "Not stated",
+      "employer_posting_date": null, "official_url": "https://careers.cogeco.ca/job/1122/Analyst, Pricing- Consumer Market", "secondary_url": null, "requisition_id": "1122",
+      "summary": "Supports the Manager, Pricing with competitive pricing analysis, customer/financial/demand analytics, pricing models, a competitive pricing database and marketing-side rate code management for Cogeco's consumer (residential) offers.",
+      "pricing_focus": "Residential cable/internet pricing analytics and rate codes",
+      "level_band": "analyst", "level": "Analyst",
+      "scope_fit": "in_scope", "scope_note": "Asks for 5–10 years in analytics and mandatory telecom/cable pricing-strategy experience, so it is senior for an analyst title. The page shows Apply Now but no date. Different job ID from JOB-0007 (Pricing manager, 1102).", "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Kuona", "title": "Revenue Growth Management Analyst (Customer Success Specialist)", "business_unit": "Operations – Customer Success (RGM SaaS)", "category": "RGM",
+      "country": "Colombia", "city": "Bogotá", "location_note": "Only candidates in Bogotá are considered",
+      "work_mode": "Hybrid", "work_model": "Hybrid, on-site a few days per week", "salary_advertised": "Not stated",
+      "employer_posting_date": null, "official_url": "https://www.careers-page.com/kuona/job/QW76WYY9", "secondary_url": "https://co.trabajo.org/oferta-4041-1d563285ada530f405b3a3260789e082", "requisition_id": "QW76WYY9",
+      "summary": "Supports CPG and retail clients on Kuona's AI revenue-optimization platform: pricing and promotion strategy, shopper and segment analysis, econometric and time-series forecasting, identifying pricing opportunities, and acting as main contact for client teams.",
+      "pricing_focus": "Client-facing CPG pricing and promotion analytics on an RGM SaaS platform",
+      "level_band": "analyst", "level": "Analyst",
+      "scope_fit": "borderline", "scope_note": "The title says Revenue Growth Management, but the role is customer success at an RGM software vendor (pricing and promo analytics delivered for clients) rather than an in-house pricing role. The careers-page.com posting shows no date; the trabajo.org copy shows 2026-11-22 ('hace 1 semana'). Asks for 1+ year in a pricing or revenue role.", "strategy_confidence": "Low"
+    },
+    {
+      "company": "Mercor", "title": "Pricing and Monetization Manager", "business_unit": "Pricing (data products)", "category": "Monetization",
+      "country": "United States", "city": "San Francisco", "location_note": "Company works in person in its San Francisco, New York and London offices",
+      "work_mode": "In person", "work_model": "In person five days a week", "salary_advertised": "USD 190k–250k per year (plus equity)",
+      "employer_posting_date": "2026-10-15", "official_url": "https://jobs.ashbyhq.com/mercor/9c7ccc8f-c5c1-4f56-be2c-dabf1d58d3ae", "secondary_url": "https://jobs.menlovc.com/companies/mercor/jobs/97019275-pricing-and-monetization-manager", "requisition_id": "9c7ccc8f-c5c1-4f56-be2c-dabf1d58d3ae",
+      "summary": "Owns pricing across Mercor's AI training-data products: buy-side fair-value and cost-to-serve models, defining the priceable unit per data type, sell-side pricing and packaging, tiered rate cards, and unit economics per deal and product.",
+      "pricing_focus": "Two-sided pricing for an AI training-data marketplace",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope", "scope_note": "Date, pay and description come from the Menlo Ventures job-board copy, which links to the Ashby URL above (the Ashby page renders only the title; the posting API is too large to read). Asks for 6+ years in pricing, monetization or revenue roles and a record of building pricing models from scratch.", "strategy_confidence": "Medium"
+    }
+  ],
+  "url_updates": [],
+  "strategy_updates": [
+    {
+      "id": null, "company": "Rogers", "business_unit": "Wireless – Hardware (device) Pricing",
+      "pricing_theme": "Pushing wireless prices up in step with Bell and Telus while keeping device and acquisition offers competitive",
+      "current_model": "Tiered bring-your-own-phone 5G+ plans with Auto-Pay discounts. As reported by iPhone in Canada on 2026-10-09: 5G+ Lite 60GB $70, Essentials 100GB $75, Popular unlimited $90, Ultimate $100 per month. Devices are sold with promotions and financing; hardware price charts are not published as a single list.",
+      "industry": "Telecom",
+      "posting_evidence": [
+        "Manager level, Toronto (Calgary also listed), fully onsite with weekend work as needed; posted 2026-11-18 (req 345236)",
+        "Owns above- and below-the-line hardware pricing strategy, including acquisition pricing for specific segments",
+        "Maintains hardware price charts 'with a very high level of accuracy' and sets pricing principles across Marketing, Finance, Device Management and Base Management",
+        "Measures pricing impact on acquisition, funding, competition, hardware spend and ARPU; plans promotions that are profitable across segments",
+        "Presents pricing proposals and performance updates to leadership"
+      ],
+      "news": [
+        { "date": "2026-10-09", "summary": "Rogers and Telus followed Bell by raising three of four main bring-your-own-phone plans by $5 a month (Rogers 5G+ Lite to $70, Essentials to $75, Popular to $90), leaving the $100 Ultimate tier unchanged.", "source": "iPhone in Canada", "url": "https://www.iphoneincanada.ca/2026/10/09/rogers-and-telus-raise-wireless-prices-by-5-following-bells-lead/" },
+        { "date": "2026-11-11", "summary": "A billing notice raises Rogers Xfinity Internet Ultimate 1G (former Shaw customers) by $7 to $142 a month from February 18, 2027, and adds a 1.6% credit-card processing charge from January 17, 2027 (not in Quebec).", "source": "iPhone in Canada", "url": "https://www.iphoneincanada.ca/2026/11/11/rogers-shaw-internet-price-increase-february-2027/" }
+      ],
+      "interpretation": "Rogers is raising its service prices: $5 plan increases in October that matched Bell and Telus, plus new internet increases and a card-payment fee. Inference: as plan prices rise, device pricing and acquisition subsidies become the main tool for winning switchers without starting a plan-price war, which explains a dedicated hardware pricing manager tied to ARPU and hardware-spend metrics. The role looks like an execution-and-analytics lead (price charts, promos, leadership updates) inside the wireless marketing team more than a strategy-setting head.",
+      "open_questions": [
+        "How much hardware subsidy and promo budget does the role control, and who approves below-the-line offers?",
+        "How does device pricing coordinate with the base-plan pricing team that owns the $5 plan increases (JOB-0116)?",
+        "What results does the business case use for acquisition promos: gross adds, ARPU, or hardware margin?"
+      ],
+      "caveat": "Plan prices come from a news site's check of new-signup pricing, not Rogers filings. The posting names no reporting line or team size.",
+      "confidence": "Medium", "linked_job_refs": ["new:0", "JOB-0116"]
+    },
+    {
+      "id": null, "company": "Cogeco", "business_unit": "Consumer Market – Pricing (Marketing)",
+      "pricing_theme": "Building competitive pricing analytics and offer/rate-code governance for residential cable and internet",
+      "current_model": null,
+      "industry": "Telecom",
+      "posting_evidence": [
+        "Analyst title in Burlington, Ontario (req 1122); no date, salary or work model stated",
+        "Supports the Manager, Pricing through competitive analytics and building and implementing pricing strategies across markets and channels",
+        "Manages the marketing side of the rate code process and maintains a central database of offers",
+        "Builds standardized pricing models and a competitive pricing database; analyzes customer, financial and demand data",
+        "Requires 5–10 years in analytics and 5–10 years at a large telecom or cable company with pricing strategy experience (mandatory); SQL, Excel, Access"
+      ],
+      "news": [],
+      "interpretation": "Cogeco is staffing its consumer pricing team in Ontario under a pricing manager (a Montreal 'Pricing manager' role, JOB-0007, is also tracked). Inference: the focus on rate codes, a central offer database and standardized pricing models suggests offer sprawl that Cogeco wants to rationalize while it competes with Bell and Rogers, which both raised Ontario internet prices in 2026. The analyst would mostly support competitive monitoring and offer governance rather than set price levels.",
+      "open_questions": [
+        "Is the role tied to the Ontario footprint only, or to Quebec as well?",
+        "How many active rate codes and offers exist today, and is there a simplification target?",
+        "Does the team also price Cogeco Mobile, or only internet and video?"
+      ],
+      "caveat": "No dated pricing news or published price list was found today; the interpretation rests on the posting and on competitor moves.",
+      "confidence": "Low", "linked_job_refs": ["new:1", "JOB-0007"]
+    },
+    {
+      "id": null, "company": "Kuona", "business_unit": "Operations – Customer Success (RGM SaaS)",
+      "pricing_theme": "Selling AI pricing and promotion optimization to CPG and retail clients, delivered through analyst-heavy customer success",
+      "current_model": null,
+      "industry": "Software",
+      "posting_evidence": [
+        "Analyst-level customer success role in Bogotá, hybrid with on-site days; Bogotá residents only; no date or salary on the employer page",
+        "Supports Kuona's SaaS revenue optimization platform across pricing and promotion strategy, shopper and segment analysis and product performance",
+        "Builds econometric forecasting and time-series models and prepares sales-engineering reports",
+        "Identifies pricing opportunities for clients and is the main contact for client teams",
+        "Asks for 1+ year of experience in a pricing or revenue role"
+      ],
+      "news": [],
+      "interpretation": "Kuona sells an RGM suite (pricing, promotions, execution) to CPG and retail brands. Inference: putting econometric modeling inside customer success means clients get value from analysts who turn model output into pricing recommendations, not from self-serve software alone. The role is a way into LATAM CPG pricing analytics, but it is vendor-side and client-facing, not ownership of a company's own prices.",
+      "open_questions": [
+        "Which clients and categories would the analyst cover, and in which countries?",
+        "How is Kuona's own software priced (per category, per SKU, per client), and does customer success own renewals?",
+        "How much of the work is model building versus account management and reporting?"
+      ],
+      "caveat": "No 2026 company news was found and Kuona does not publish its own pricing; the analysis rests on the posting and Kuona's product pages.",
+      "confidence": "Low", "linked_job_refs": ["new:2"]
+    },
+    {
+      "id": null, "company": "Mercor", "business_unit": "Pricing (data products)",
+      "pricing_theme": "Creating a pricing function from scratch for AI training-data products, on both the buy and sell sides of the marketplace",
+      "current_model": null,
+      "industry": "Software",
+      "posting_evidence": [
+        "Manager level, San Francisco, in person five days a week; USD 190k–250k plus equity; posted 2026-10-15 per the Menlo Ventures board copy",
+        "Buy side: estimate fair market value for purchased data by type, domain and buyer, set cost ceilings, track competitor bidding, model fully loaded cost to serve (acquisition, QC, anonymization, LLM inference)",
+        "Sell side: pricing and packaging by data type, volume, format and segment; tiered rate cards for repeatable data products; unit economics per deal and per product, including transfer pricing and chargebacks",
+        "Requires a record of building pricing models from scratch and comfort with limited public benchmarks; two-sided marketplace pricing experience is a plus"
+      ],
+      "news": [],
+      "interpretation": "Mercor appears to be moving from deal-by-deal pricing of custom data work toward standard rate cards and repeatable data products (inference from the 'from scratch' and 'repeatable data products' wording). Pricing both what it pays contributors and what it charges AI labs suggests margin control is now a priority as volumes grow. The role would set the company's first pricing architecture, so it carries a lot of influence but needs heavy cross-functional work with Sourcing, Sales and Finance.",
+      "open_questions": [
+        "Who does the role report to (Finance, Product or the founders), and is there any existing pricing team?",
+        "How concentrated is revenue among a few AI-lab customers, and how much pricing power does that leave?",
+        "Will rate cards be published to customers or kept as internal guardrails for sales?"
+      ],
+      "caveat": "Mercor is a private AI-data marketplace with no public price list; classified as Software for this tracker. All posting details come from a VC job-board copy of the Ashby posting.",
+      "confidence": "Medium", "linked_job_refs": ["new:3"]
+    }
+  ],
+  "people": [],
+  "notes": "Four new roles: Rogers Manager, Hardware Pricing (Toronto, Nov 18); Cogeco Analyst, Pricing (Burlington, undated); Kuona RGM Analyst (Bogotá, borderline: customer success at an RGM software vendor); Mercor Pricing and Monetization Manager (SF, US). Skipped: Varicent Director, Pricing Strategy and Operations / Deal Desk & Pricing Strategy (Toronto, req 483, Greenhouse 5435569008 and 5445965008): read in full, but it is deal-desk-led, so out of scope. Also skipped: Rogers Contract Pricing Specialist (contract administration), Transat airline revenue control (accounting), PTA Coordinador pricing (freight), and an elempleo 'Pricing manager / analyst latam' (1886800120, already noted as a duplicate of JOB-0153). Closed or removed: Air Canada RM analyst (410), Zscaler, Redox, Verizon, Félix, Rogo, Banco de Occidente. Flag: Dropbox JOB-0120 (Greenhouse 8275002) is still listed on the Greenhouse API (updated 2026-11-25) even though jobs.dropbox.com redirects, so its 'inactive' status looks false. No official URLs found today for the unable_to_verify leads (L'Oréal, Arterra, DuraVent, Postobón, Applus+). GHL Hoteles and Siigo were checked with only one combined search."
+}

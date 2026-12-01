@@ -4088,5 +4088,139 @@
     ],
     "industry": "Mobility / Bikeshare equipment and services",
     "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0119",
+    "company": "Rogers",
+    "business_unit": "Wireless – Hardware (device) Pricing",
+    "baseline_date": "2026-12-01",
+    "last_updated": "2026-12-01",
+    "pricing_theme": "Pushing wireless prices up in step with Bell and Telus while keeping device and acquisition offers competitive",
+    "current_model": "Tiered bring-your-own-phone 5G+ plans with Auto-Pay discounts. As reported by iPhone in Canada on 2026-10-09: 5G+ Lite 60GB $70, Essentials 100GB $75, Popular unlimited $90, Ultimate $100 per month. Devices are sold with promotions and financing; hardware price charts are not published as a single list.",
+    "posting_evidence": [
+      "Manager level, Toronto (Calgary also listed), fully onsite with weekend work as needed; posted 2026-11-18 (req 345236)",
+      "Owns above- and below-the-line hardware pricing strategy, including acquisition pricing for specific segments",
+      "Maintains hardware price charts 'with a very high level of accuracy' and sets pricing principles across Marketing, Finance, Device Management and Base Management",
+      "Measures pricing impact on acquisition, funding, competition, hardware spend and ARPU; plans promotions that are profitable across segments",
+      "Presents pricing proposals and performance updates to leadership"
+    ],
+    "news": [
+      {
+        "date": "2026-10-09",
+        "summary": "Rogers and Telus followed Bell by raising three of four main bring-your-own-phone plans by $5 a month (Rogers 5G+ Lite to $70, Essentials to $75, Popular to $90), leaving the $100 Ultimate tier unchanged.",
+        "source": "iPhone in Canada",
+        "url": "https://www.iphoneincanada.ca/2026/10/09/rogers-and-telus-raise-wireless-prices-by-5-following-bells-lead/"
+      },
+      {
+        "date": "2026-11-11",
+        "summary": "A billing notice raises Rogers Xfinity Internet Ultimate 1G (former Shaw customers) by $7 to $142 a month from February 18, 2027, and adds a 1.6% credit-card processing charge from January 17, 2027 (not in Quebec).",
+        "source": "iPhone in Canada",
+        "url": "https://www.iphoneincanada.ca/2026/11/11/rogers-shaw-internet-price-increase-february-2027/"
+      }
+    ],
+    "interpretation": "Rogers is raising its service prices: $5 plan increases in October that matched Bell and Telus, plus new internet increases and a card-payment fee. Inference: as plan prices rise, device pricing and acquisition subsidies become the main tool for winning switchers without starting a plan-price war, which explains a dedicated hardware pricing manager tied to ARPU and hardware-spend metrics. The role looks like an execution-and-analytics lead (price charts, promos, leadership updates) inside the wireless marketing team more than a strategy-setting head.",
+    "open_questions": [
+      "How much hardware subsidy and promo budget does the role control, and who approves below-the-line offers?",
+      "How does device pricing coordinate with the base-plan pricing team that owns the $5 plan increases (JOB-0116)?",
+      "What results does the business case use for acquisition promos: gross adds, ARPU, or hardware margin?"
+    ],
+    "caveat": "Plan prices come from a news site's check of new-signup pricing, not Rogers filings. The posting names no reporting line or team size.",
+    "confidence": "Medium",
+    "linked_job_ids": [
+      "JOB-0116",
+      "JOB-0175"
+    ],
+    "industry": "Telecom",
+    "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0120",
+    "company": "Cogeco",
+    "business_unit": "Consumer Market – Pricing (Marketing)",
+    "baseline_date": "2026-12-01",
+    "last_updated": "2026-12-01",
+    "pricing_theme": "Building competitive pricing analytics and offer/rate-code governance for residential cable and internet",
+    "current_model": null,
+    "posting_evidence": [
+      "Analyst title in Burlington, Ontario (req 1122); no date, salary or work model stated",
+      "Supports the Manager, Pricing through competitive analytics and building and implementing pricing strategies across markets and channels",
+      "Manages the marketing side of the rate code process and maintains a central database of offers",
+      "Builds standardized pricing models and a competitive pricing database; analyzes customer, financial and demand data",
+      "Requires 5–10 years in analytics and 5–10 years at a large telecom or cable company with pricing strategy experience (mandatory); SQL, Excel, Access"
+    ],
+    "news": [],
+    "interpretation": "Cogeco is staffing its consumer pricing team in Ontario under a pricing manager (a Montreal 'Pricing manager' role, JOB-0007, is also tracked). Inference: the focus on rate codes, a central offer database and standardized pricing models suggests offer sprawl that Cogeco wants to rationalize while it competes with Bell and Rogers, which both raised Ontario internet prices in 2026. The analyst would mostly support competitive monitoring and offer governance rather than set price levels.",
+    "open_questions": [
+      "Is the role tied to the Ontario footprint only, or to Quebec as well?",
+      "How many active rate codes and offers exist today, and is there a simplification target?",
+      "Does the team also price Cogeco Mobile, or only internet and video?"
+    ],
+    "caveat": "No dated pricing news or published price list was found today; the interpretation rests on the posting and on competitor moves.",
+    "confidence": "Low",
+    "linked_job_ids": [
+      "JOB-0007",
+      "JOB-0176"
+    ],
+    "industry": "Telecom",
+    "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0121",
+    "company": "Kuona",
+    "business_unit": "Operations – Customer Success (RGM SaaS)",
+    "baseline_date": "2026-12-01",
+    "last_updated": "2026-12-01",
+    "pricing_theme": "Selling AI pricing and promotion optimization to CPG and retail clients, delivered through analyst-heavy customer success",
+    "current_model": null,
+    "posting_evidence": [
+      "Analyst-level customer success role in Bogotá, hybrid with on-site days; Bogotá residents only; no date or salary on the employer page",
+      "Supports Kuona's SaaS revenue optimization platform across pricing and promotion strategy, shopper and segment analysis and product performance",
+      "Builds econometric forecasting and time-series models and prepares sales-engineering reports",
+      "Identifies pricing opportunities for clients and is the main contact for client teams",
+      "Asks for 1+ year of experience in a pricing or revenue role"
+    ],
+    "news": [],
+    "interpretation": "Kuona sells an RGM suite (pricing, promotions, execution) to CPG and retail brands. Inference: putting econometric modeling inside customer success means clients get value from analysts who turn model output into pricing recommendations, not from self-serve software alone. The role is a way into LATAM CPG pricing analytics, but it is vendor-side and client-facing, not ownership of a company's own prices.",
+    "open_questions": [
+      "Which clients and categories would the analyst cover, and in which countries?",
+      "How is Kuona's own software priced (per category, per SKU, per client), and does customer success own renewals?",
+      "How much of the work is model building versus account management and reporting?"
+    ],
+    "caveat": "No 2026 company news was found and Kuona does not publish its own pricing; the analysis rests on the posting and Kuona's product pages.",
+    "confidence": "Low",
+    "linked_job_ids": [
+      "JOB-0177"
+    ],
+    "industry": "Software",
+    "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0122",
+    "company": "Mercor",
+    "business_unit": "Pricing (data products)",
+    "baseline_date": "2026-12-01",
+    "last_updated": "2026-12-01",
+    "pricing_theme": "Creating a pricing function from scratch for AI training-data products, on both the buy and sell sides of the marketplace",
+    "current_model": null,
+    "posting_evidence": [
+      "Manager level, San Francisco, in person five days a week; USD 190k–250k plus equity; posted 2026-10-15 per the Menlo Ventures board copy",
+      "Buy side: estimate fair market value for purchased data by type, domain and buyer, set cost ceilings, track competitor bidding, model fully loaded cost to serve (acquisition, QC, anonymization, LLM inference)",
+      "Sell side: pricing and packaging by data type, volume, format and segment; tiered rate cards for repeatable data products; unit economics per deal and per product, including transfer pricing and chargebacks",
+      "Requires a record of building pricing models from scratch and comfort with limited public benchmarks; two-sided marketplace pricing experience is a plus"
+    ],
+    "news": [],
+    "interpretation": "Mercor appears to be moving from deal-by-deal pricing of custom data work toward standard rate cards and repeatable data products (inference from the 'from scratch' and 'repeatable data products' wording). Pricing both what it pays contributors and what it charges AI labs suggests margin control is now a priority as volumes grow. The role would set the company's first pricing architecture, so it carries a lot of influence but needs heavy cross-functional work with Sourcing, Sales and Finance.",
+    "open_questions": [
+      "Who does the role report to (Finance, Product or the founders), and is there any existing pricing team?",
+      "How concentrated is revenue among a few AI-lab customers, and how much pricing power does that leave?",
+      "Will rate cards be published to customers or kept as internal guardrails for sales?"
+    ],
+    "caveat": "Mercor is a private AI-data marketplace with no public price list; classified as Software for this tracker. All posting details come from a VC job-board copy of the Ashby posting.",
+    "confidence": "Medium",
+    "linked_job_ids": [
+      "JOB-0178"
+    ],
+    "industry": "Software",
+    "analysis_status": "analyzed"
   }
 ]
