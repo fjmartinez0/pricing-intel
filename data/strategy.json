@@ -4222,5 +4222,78 @@
     ],
     "industry": "Software",
     "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0123",
+    "company": "Fastly",
+    "business_unit": "Finance (CFO organization)",
+    "baseline_date": "2026-12-02",
+    "last_updated": "2026-12-02",
+    "pricing_theme": "Packaging a usage-metered edge platform as it adds security and AI products and works to broaden growth beyond its largest accounts",
+    "current_model": "Usage-based with free allowances (Free and pay-as-you-go Growth tiers, custom Enterprise). Bandwidth is $0.12/GB for the next 10 TB in North America/Europe after 100 GB free, then $0.08/GB; CDN requests are $0.01 per 10,000 after 1M free. Preconfigured Network Services packages: Basic $1,500/month (100M requests), Starter $6,000/month (500M requests); Advantage and Ultimate are contact-sales. Compute Starter is $500/month and Observability Starter $1,500/month. Security tiers (Core, Core Plus, Total) and Next-Gen WAF are contact-sales; DDoS Protection is per request ($1.00 per 10,000 after 500,000 free); AI Runtime Control is $2.50 per 10,000 requests, falling to $1.75 at volume (per Fastly's public pricing page, read 2026-12-02).",
+    "posting_evidence": [
+      "Senior Manager - Pricing & Packaging, San Francisco office, hybrid; first published on Greenhouse 2026-11-19 (req JR10002883); $143,860-$172,632 plus equity and bonus.",
+      "Sits in Finance under the CFO organization (Greenhouse metadata: Department Finance/CFO; Workday Department Leader Rich Wong), not in Product.",
+      "Mandate: lead pricing and packaging programs and end-to-end commercialization from concept to launch with Sales, Marketing, Legal, Finance and Business Systems.",
+      "Methods: willingness-to-pay research, analysis of pricing and discounting trends, advising on pricing metrics and frameworks; requires strong B2B, SaaS and usage-based monetization experience.",
+      "Preferred: infrastructure, cloud networking or security background and CPQ / quote-to-cash requirements experience; tools named are Excel, Looker and Salesforce."
+    ],
+    "news": [
+      {
+        "date": "2026-11-04",
+        "summary": "Q3 2026 revenue was $190.19M (+20.2% YoY); the top ten customers grew 46% to 39% of revenue while the rest of the base grew 8%; security growth slowed to 32%; LTM net revenue retention reached 119%; new AI Firewall and AI Runtime Control products were cited.",
+        "source": "Earnings Whispers (via Finviz)",
+        "url": "https://finviz.com/news/416337/fastly-beats-and-raises-for-a-third-straight-time-but-growth-is-narrowing-toward-its-largest-customers"
+      },
+      {
+        "date": "2026-09-27",
+        "summary": "A pricing-change tracker logged a new AI Platform category on Fastly's pricing page: AI Runtime Control priced per 10,000 requests ($2.50 falling to $1.75 with volume, 100K free) and AI Firewall at contact-sales; Network Protect (Oct 18) and managed Secondary DNS (Oct 26) were later added as contact-sales items.",
+        "source": "PricingSaaS",
+        "url": "https://pricingsaas.com/companies/fastly?page=html"
+      }
+    ],
+    "interpretation": "Fastly is adding security and AI products on top of a usage-metered CDN, and its published pricing mixes self-serve per-unit rates, fixed monthly packages and many contact-sales SKUs; that mix is the kind of portfolio a dedicated pricing and packaging lead would rationalise. Q3 showed growth concentrated in the top ten customers while the rest of the base grew 8%, so a likely (inferred) priority is packaging that wins and expands mid-market accounts, alongside pricing for the new AI products. Because the role sits in the CFO organization, expect a margin and discount-discipline lens (discounting trends, CPQ, revenue recognition) as much as product-led packaging.",
+    "open_questions": [
+      "Is the remit the whole portfolio (delivery, security, compute, AI) or mainly the new security and AI SKUs, and who owns list price versus deal discounting?",
+      "Is there a plan to move more contact-sales products to published self-serve pricing to reach customers outside the top ten?",
+      "Who does the role report to within Finance, and how is pricing governed with Product?"
+    ],
+    "caveat": "US-only role; the change log comes from a third-party tracker, and the reporting line is inferred from Greenhouse metadata rather than stated in the posting.",
+    "confidence": "Medium",
+    "linked_job_ids": [
+      "JOB-0180"
+    ],
+    "industry": "Software",
+    "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0124",
+    "company": "BMO",
+    "business_unit": "Treasury and Payment Solutions (TPS)",
+    "baseline_date": "2026-12-02",
+    "last_updated": "2026-12-02",
+    "pricing_theme": "Tightening fee pricing and plugging revenue leakage in commercial cash management",
+    "current_model": null,
+    "posting_evidence": [
+      "Revenue Management Manager, Toronto (250 Yonge Street); posted 2026-11-24 with a 2026-12-24 application deadline; CAD 70,000-150,000; work mode not stated.",
+      "Mandate: develop data strategies to improve TPS revenue and profitability, and build and evaluate TPS fee pricing strategies with Product using internal, industry and benchmarking data.",
+      "Supports TPS Sales on client exception pricing, finds revenue leakage and pricing opportunities, and strengthens pricing processes and controls.",
+      "Builds and maintains pricing tools, reports and dashboards; Excel and Power BI expected, Alteryx or Business Objects an asset; treasury or cash-management knowledge an asset.",
+      "About 5-7 years of experience; job family is Data Analytics & Reporting, which points to an analytically heavy manager role; no reporting line stated."
+    ],
+    "news": [],
+    "interpretation": "The posting suggests (inferred) that BMO wants more control over how TPS fees are set and realised, with exception pricing and leakage named explicitly, so the job is about price realisation and governance as much as list-price strategy. Pairing fee-strategy work with benchmarking and dashboards points to building a repeatable pricing analytics capability for a fee-based business that matters more as rate-driven deposit income moves. No pricing news specific to BMO's Canadian TPS was found today, so the timing driver is unknown.",
+    "open_questions": [
+      "How much exception pricing does TPS grant today, and does the role have authority to approve or only analyse it?",
+      "Who owns the TPS fee schedule (Product or Revenue Management), and is a repricing exercise planned for 2027?",
+      "Is the role in the Canadian TPS business only, or does it also cover the US (BMO's US treasury fee schedules)?"
+    ],
+    "caveat": "Based on a job-level aggregator copy of the posting (BMO's own page could not be loaded), and no recent BMO TPS pricing news was found.",
+    "confidence": "Low",
+    "linked_job_ids": [
+      "JOB-0179"
+    ],
+    "industry": "Banking",
+    "analysis_status": "analyzed"
   }
 ]

@@ -270,5 +270,21 @@
     "found_via": "Arterra Wines Canada 'Our People' page, read 2026-11-25",
     "first_seen": "2026-11-25",
     "notes": "Reporting link from the role to this EVP is inferred from the titles; the direct manager (VP, Market Strategy) was not named."
+  },
+  {
+    "id": "PERSON-0018",
+    "name": "Rich Wong",
+    "title": "Chief Financial Officer",
+    "company": "Fastly",
+    "contact_type": "relevant_contact",
+    "relationship": "Executive over the Finance/CFO department where the role sits",
+    "relevance": "Fastly's Greenhouse posting metadata names him as the Workday Department Leader for this Finance role, so the pricing and packaging function rolls up to him.",
+    "opportunity_id": "JOB-0180",
+    "linkedin_profile": null,
+    "verification": "Named as 'Workday Department Leader' in the Greenhouse job API metadata for job 8399827; his CFO title (since August 2025) comes from search results for Fastly's 2025-08-06 Business Wire announcement.",
+    "evidence_url": "https://boards-api.greenhouse.io/v1/boards/fastly/jobs/8399827",
+    "found_via": "Fastly Greenhouse job API, read 2026-12-02",
+    "first_seen": "2026-12-02",
+    "notes": "Department leader, not the hiring manager; the direct manager is not named."
   }
 ]
