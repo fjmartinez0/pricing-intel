@@ -4295,5 +4295,50 @@
     ],
     "industry": "Banking",
     "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0125",
+    "company": "Canadian Tire Corporation",
+    "business_unit": "Pricing & Promotions (Pricing Operations and Regional Pricing)",
+    "baseline_date": "2026-12-03",
+    "last_updated": "2026-12-03",
+    "pricing_theme": "Leaning into promotional, value-led pricing while building regional pricing and pricing-operations capability to protect a 35%+ retail gross margin.",
+    "current_model": "Multi-banner retailer (Canadian Tire Retail, SportChek, Mark's, Party City, Petroleum) selling at shelf prices with a weekly flyer of regular, promotional and discount prices (per the Pricing Specialist posting) and the Triangle Rewards loyalty program (close to 10 million registered members, per the Q3 2026 release). Canadian Tire Retail runs through Associate Dealers, which is why postings mention a 'dealer split' in cost. Q3 2026 retail gross margin excluding petroleum was 35.6%.",
+    "posting_evidence": [
+      "Three Toronto pricing postings in late November 2026: Manager, Pricing Operations (JR168475, 2026-11-23, $100-110k), Associate Manager, Regional Pricing (JR164471, 2026-11-20, $68-75k) and Pricing Specialist (JR168227, 2026-11-24, $45-50k).",
+      "The Pricing Operations manager runs price, cost and flyer change execution, sets SLAs, RACIs and escalation paths, and is 'business owner for POET and related pricing capabilities', turning requirements into technology roadmaps.",
+      "Named partner teams include Merchandising, Promo Planning, 'Pricing Value Evolution', Merchandising Platforms and Finance Operations, which suggests a dedicated price-value program inside Pricing & Promotions.",
+      "Regional Pricing is a separate team of analysts led by a Manager, Regional Pricing, focused on guardrail compliance, competitor and customer-response analysis, and 'growth and scaling of Regional Pricing capabilities'.",
+      "The Pricing Specialist role manages landed-cost changes and the dealer split, validates weekly flyer prices, and is asked to help automate pricing workflows."
+    ],
+    "news": [
+      {
+        "date": "2026-11-12",
+        "summary": "Q3 2026 retail comparable sales rose 3.2% across all banners, with loyalty sales up 6.3% and eCommerce up 15.3%; the retail gross margin rate excluding petroleum fell 16 bps to 35.6%.",
+        "source": "Canadian Tire Corporation",
+        "url": "https://corp.canadiantire.ca/English/media/news-releases/press-release-details/2026/Canadian-Tire-Corporation-Reports-Strong-Third-Quarter-2026-Results-and-Annual-Dividend-Increase/default.aspx"
+      },
+      {
+        "date": "2026-11-13",
+        "summary": "On the Q3 call, management said promotional pricing was a key driver of results as shoppers sought value, flagged Q4 margin pressure from promotional investment and transportation costs, and reiterated a long-term retail gross margin target above 35%.",
+        "source": "MarketBeat via Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-tire-ctc-said-q3-121447966.html"
+      }
+    ],
+    "interpretation": "CTC is using promotions to win share in a value-seeking market while defending a margin floor, so execution accuracy and regional price precision matter as much as headline price strategy. Hiring at the same time across pricing operations, regional pricing and specialist levels, plus a business owner for the POET pricing system, suggests (inference) the company is industrializing pricing execution and scaling zone or regional pricing rather than adding strategists. Management said in mid-November that it expects a promotion-heavy cycle and margin pressure into 2027, which explains the timing: every basis point of price leakage or flyer error now shows up against the 35% target. For a candidate, the operations manager role is a systems-and-governance mandate (process, controls, automation) with high visibility, not a pricing strategy seat.",
+    "open_questions": [
+      "What is POET, which system does it replace, and how far along is the rollout and automation of price, cost and flyer changes?",
+      "How are decision rights split between Pricing Strategy, 'Pricing Value Evolution', Regional Pricing and Pricing Operations, and who sets regional price overrides?",
+      "Is the VP, Pricing & Promotions role seen on job boards (reporting to the SVP Customer Strategy, Analytics and Merchandise Planning) filled, and will these teams roll up to that person?"
+    ],
+    "caveat": "Based on three postings and Q3 commentary; the VP, Pricing & Promotions posting and the Globe and Mail article on price cuts were seen only in search snippets and were not read, and the Associate Manager posting could not be confirmed live on Workday.",
+    "confidence": "Medium",
+    "linked_job_ids": [
+      "JOB-0181",
+      "JOB-0182",
+      "JOB-0183"
+    ],
+    "industry": "Retail",
+    "analysis_status": "analyzed"
   }
 ]

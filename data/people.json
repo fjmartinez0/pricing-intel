@@ -286,5 +286,21 @@
     "found_via": "Fastly Greenhouse job API, read 2026-12-02",
     "first_seen": "2026-12-02",
     "notes": "Department leader, not the hiring manager; the direct manager is not named."
+  },
+  {
+    "id": "PERSON-0019",
+    "name": "TJ Flood",
+    "title": "Chief Operating Officer",
+    "company": "Canadian Tire Corporation",
+    "contact_type": "relevant_contact",
+    "relationship": "Executive commenting publicly on CTC's pricing and margin outlook",
+    "relevance": "On the Q3 2026 call he spoke to the cost headwinds behind promotional and margin decisions and reiterated the long-term retail gross margin target above 35% that the pricing teams are measured against.",
+    "opportunity_id": "JOB-0181",
+    "linkedin_profile": null,
+    "verification": "Named with title in a Q3 2026 earnings-call summary read today",
+    "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/canadian-tire-ctc-said-q3-121447966.html",
+    "found_via": "MarketBeat via Yahoo Finance, Q3 2026 earnings call summary, read 2026-12-03",
+    "first_seen": "2026-12-03",
+    "notes": "Not identified as the hiring manager; the postings name no reporting manager for Pricing Operations."
   }
 ]

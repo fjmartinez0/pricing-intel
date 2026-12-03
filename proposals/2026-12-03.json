@@ -1,0 +1,90 @@
+{
+  "run_date": "2026-12-03",
+  "searches_run": 62,
+  "searches_by_country": { "Canada": 29, "Colombia": 20, "United States": 13 },
+  "watchlist_checked": [
+    "Canadian Tire", "Molson Coors Canada", "Dollarama", "Belron Canada", "Loblaw", "Metro", "Sobeys / Empire", "Couche-Tard", "BRP", "Saputo",
+    "Procter & Gamble", "Unilever", "Nestlé", "Kimberly-Clark", "Colgate-Palmolive", "Natura &Co", "Belcorp", "Softys",
+    "OpenAI", "Anthropic", "Databricks", "Figma", "Notion", "Cisco"
+  ],
+  "new_opportunities": [
+    {
+      "company": "Canadian Tire Corporation", "title": "Manager, Pricing Operations", "business_unit": "Pricing & Promotions (Pricing Operations)", "category": "Pricing",
+      "country": "Canada", "city": "Toronto", "location_note": "Requisition site: 20 Eglinton West",
+      "work_mode": "Unknown", "work_model": "Not stated", "salary_advertised": "The target salary range is between $100,000.00 and $110,000.00 CAD Annual.",
+      "employer_posting_date": "2026-11-23", "official_url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Manager--Pricing-Operations_JR168475", "secondary_url": "https://zapply.jobs/jobs/613a3922-46e0-4016-b198-61baed6c0965/", "requisition_id": "JR168475",
+      "summary": "Leads the Pricing Operations team that executes price, cost and flyer changes, sets operational governance (SLAs, RACIs, escalation) and acts as business owner of the POET pricing capability.",
+      "pricing_focus": "Retail pricing operations and governance; pricing system ownership",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope", "scope_note": "Workday CXS shows startDate 2026-11-23, canApply true and an application end date of 2026-12-07, so it closes soon. More operational than strategy-setting, but it is a people-leading pricing role inside CTC's Pricing & Promotions organization.", "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Canadian Tire Corporation", "title": "Pricing Specialist", "business_unit": "Pricing & Promotions (category pricing execution)", "category": "Pricing",
+      "country": "Canada", "city": "Toronto", "location_note": "Requisition site: 20 Eglinton West",
+      "work_mode": "Unknown", "work_model": "Not stated", "salary_advertised": "Target range of $45,000 to $50,000 CAD per year",
+      "employer_posting_date": "2026-11-24", "official_url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Pricing-Specialist_JR168227", "secondary_url": "https://zapply.jobs/jobs/ae3fd6a5-28be-4cd6-96cd-6e10b93e99cc/", "requisition_id": "JR168227",
+      "summary": "Executes cost and price changes for categories, validates weekly flyer and promotional prices, and works with Pricing Strategy and Merchandising on margin and competitive intelligence.",
+      "pricing_focus": "Retail price and cost change execution",
+      "level_band": "analyst", "level": "Specialist",
+      "scope_fit": "in_scope", "scope_note": "Workday CXS shows startDate 2026-11-24, canApply true and an end date of 2026-12-08. Asks for 1-3 years of experience.", "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Canadian Tire Corporation", "title": "Associate Manager, Regional Pricing", "business_unit": "Pricing & Promotions (Regional Pricing)", "category": "Pricing",
+      "country": "Canada", "city": "Toronto", "location_note": null,
+      "work_mode": "Unknown", "work_model": "Not stated", "salary_advertised": "$68,000 to $75,000 CAD per year",
+      "employer_posting_date": "2026-11-20", "official_url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Associate-Manager--Regional-Pricing_JR164471", "secondary_url": "https://zapply.jobs/jobs/f54be7f4-d545-45a0-839c-6a20551349e4/", "requisition_id": "JR164471",
+      "summary": "Owns Regional Pricing workstreams, pricing guardrail compliance, reporting and issue resolution, and coaches Regional Pricing Analysts; reports to the Manager, Regional Pricing.",
+      "pricing_focus": "Regional (zone) retail pricing operations",
+      "level_band": "analyst", "level": "Senior Analyst",
+      "scope_fit": "borderline", "scope_note": "The title says Associate Manager, but the duties and pay ($68-75k) are senior-analyst level (workstream ownership, analyst coaching, no strategy mandate), so it is banded as analyst. The date and Workday URL come from the zapply copy (2026-11-20). The Workday CXS endpoint returned 403 twice today, while the same endpoint worked for the other two CTC jobs, so I could not confirm it is live. An earlier posting with the same title was dated 2026-08-25.", "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Dare Foods", "title": "Revenue Growth Management Analyst", "business_unit": "Sales Strategy & Revenue Growth Management", "category": "RGM",
+      "country": "Canada", "city": "Cambridge", "location_note": null,
+      "work_mode": "Unknown", "work_model": "Not stated", "salary_advertised": "Not stated",
+      "employer_posting_date": "2026-11-14", "official_url": "https://jobs.dayforcehcm.com/en-US/darefoods/CANDIDATEPORTAL/jobs/1333", "secondary_url": null, "requisition_id": "1333",
+      "summary": "Analyst role in Dare Foods' CPG revenue growth management team; the full responsibilities could not be read today.",
+      "pricing_focus": "CPG RGM (pricing, promotion, mix) analytics",
+      "level_band": "analyst", "level": "Analyst",
+      "scope_fit": "borderline", "scope_note": "Discovered on the UpClear CPG job list (title, Cambridge ON, posted Nov 14), which links to this Dayforce job. The Dayforce page renders only a shell for automated access, so I could not read the title, duties or status on the employer page. A separate Dare 'Revenue Growth Manager' posting (Cambridge, hybrid, reports to the Director, Sales Strategy & RGM) appears on job boards, but its date is unknown and it was not proposed.", "strategy_confidence": "Low"
+    }
+  ],
+  "url_updates": [
+    { "id": "JOB-0155", "official_url": "https://careers.loreal.com/en/job/montreal/analyste-tarification-pricing-analyst/3456/46969252096", "requisition_id": "261134", "note": "L'Oréal careers page for 'Analyste Tarification | Pricing Analyst (Montreal)', reference 261134, permanent full-time, date posted 01 Dec 2026 (a refresh of the posting the lavalici copy dates 2026-11-16, closing 2026-12-16). Duties match the tracked role: pricing contracts, price lists, commercial terms and pricing controls. Found through the careers.loreal.com TalentBrew search (/en/search-jobs/tarification/3456/1)." }
+  ],
+  "strategy_updates": [
+    {
+      "id": null, "company": "Canadian Tire Corporation", "business_unit": "Pricing & Promotions (Pricing Operations and Regional Pricing)",
+      "pricing_theme": "Leaning into promotional, value-led pricing while building regional pricing and pricing-operations capability to protect a 35%+ retail gross margin.",
+      "current_model": "Multi-banner retailer (Canadian Tire Retail, SportChek, Mark's, Party City, Petroleum) selling at shelf prices with a weekly flyer of regular, promotional and discount prices (per the Pricing Specialist posting) and the Triangle Rewards loyalty program (close to 10 million registered members, per the Q3 2026 release). Canadian Tire Retail runs through Associate Dealers, which is why postings mention a 'dealer split' in cost. Q3 2026 retail gross margin excluding petroleum was 35.6%.",
+      "industry": "Retail",
+      "posting_evidence": [
+        "Three Toronto pricing postings in late November 2026: Manager, Pricing Operations (JR168475, 2026-11-23, $100-110k), Associate Manager, Regional Pricing (JR164471, 2026-11-20, $68-75k) and Pricing Specialist (JR168227, 2026-11-24, $45-50k).",
+        "The Pricing Operations manager runs price, cost and flyer change execution, sets SLAs, RACIs and escalation paths, and is 'business owner for POET and related pricing capabilities', turning requirements into technology roadmaps.",
+        "Named partner teams include Merchandising, Promo Planning, 'Pricing Value Evolution', Merchandising Platforms and Finance Operations, which suggests a dedicated price-value program inside Pricing & Promotions.",
+        "Regional Pricing is a separate team of analysts led by a Manager, Regional Pricing, focused on guardrail compliance, competitor and customer-response analysis, and 'growth and scaling of Regional Pricing capabilities'.",
+        "The Pricing Specialist role manages landed-cost changes and the dealer split, validates weekly flyer prices, and is asked to help automate pricing workflows."
+      ],
+      "news": [
+        { "date": "2026-11-12", "summary": "Q3 2026 retail comparable sales rose 3.2% across all banners, with loyalty sales up 6.3% and eCommerce up 15.3%; the retail gross margin rate excluding petroleum fell 16 bps to 35.6%.", "source": "Canadian Tire Corporation", "url": "https://corp.canadiantire.ca/English/media/news-releases/press-release-details/2026/Canadian-Tire-Corporation-Reports-Strong-Third-Quarter-2026-Results-and-Annual-Dividend-Increase/default.aspx" },
+        { "date": "2026-11-13", "summary": "On the Q3 call, management said promotional pricing was a key driver of results as shoppers sought value, flagged Q4 margin pressure from promotional investment and transportation costs, and reiterated a long-term retail gross margin target above 35%.", "source": "MarketBeat via Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-tire-ctc-said-q3-121447966.html" }
+      ],
+      "interpretation": "CTC is using promotions to win share in a value-seeking market while defending a margin floor, so execution accuracy and regional price precision matter as much as headline price strategy. Hiring at the same time across pricing operations, regional pricing and specialist levels, plus a business owner for the POET pricing system, suggests (inference) the company is industrializing pricing execution and scaling zone or regional pricing rather than adding strategists. Management said in mid-November that it expects a promotion-heavy cycle and margin pressure into 2027, which explains the timing: every basis point of price leakage or flyer error now shows up against the 35% target. For a candidate, the operations manager role is a systems-and-governance mandate (process, controls, automation) with high visibility, not a pricing strategy seat.",
+      "open_questions": [
+        "What is POET, which system does it replace, and how far along is the rollout and automation of price, cost and flyer changes?",
+        "How are decision rights split between Pricing Strategy, 'Pricing Value Evolution', Regional Pricing and Pricing Operations, and who sets regional price overrides?",
+        "Is the VP, Pricing & Promotions role seen on job boards (reporting to the SVP Customer Strategy, Analytics and Merchandise Planning) filled, and will these teams roll up to that person?"
+      ],
+      "caveat": "Based on three postings and Q3 commentary; the VP, Pricing & Promotions posting and the Globe and Mail article on price cuts were seen only in search snippets and were not read, and the Associate Manager posting could not be confirmed live on Workday.",
+      "confidence": "Medium",
+      "linked_job_refs": ["new:0", "new:1", "new:2"]
+    }
+  ],
+  "people": [
+    { "name": "TJ Flood", "title": "Chief Operating Officer", "company": "Canadian Tire Corporation", "contact_type": "relevant_contact",
+      "relationship": "Executive commenting publicly on CTC's pricing and margin outlook", "relevance": "On the Q3 2026 call he spoke to the cost headwinds behind promotional and margin decisions and reiterated the long-term retail gross margin target above 35% that the pricing teams are measured against.",
+      "opportunity_ref": "new:0", "linkedin_profile": null, "verification": "Named with title in a Q3 2026 earnings-call summary read today", "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/canadian-tire-ctc-said-q3-121447966.html",
+      "found_via": "MarketBeat via Yahoo Finance, Q3 2026 earnings call summary, read 2026-12-03", "notes": "Not identified as the hiring manager; the postings name no reporting manager for Pricing Operations." }
+  ],
+  "notes": "Main find: three new Canadian Tire pricing roles (Toronto, posted Nov 20-24), confirmed on Workday CXS except the Associate Manager, which returned 403. L'Oréal Montreal Pricing Analyst (JOB-0155) now has an official careers.loreal.com URL. Closed, stale or out of scope, so not proposed: AbbVie Pricing Manager Market Access Montreal (404), Lightspeed Gestionnaire des prix (closed), Belron Jobillico pricing jobs (410), Rexall Director Pricing & Promotions (404), Sonar Head of Pricing (Lever 404), Anthropic Product Finance & Strategy, Monetization (closed), Coca-Cola Canada Bottling Sr Mgr RGM (filled), Kimberly-Clark Mgr Pricing & RGM Chicago (inactive), Maple Leaf RGM (September), Barry Callebaut and Grupo Bimbo LATAM roles (São Paulo / Mexico City), and Lean Solutions Group Global Pricing Manager, Barranquilla (looks like logistics freight pricing). Unconfirmed, worth re-checking: ORBCOMM Director of Pricing (Kanata/Ottawa, aggregators only), Essity 'Revenue Management Lead: Pricing & Growth Strategy' Medellín (Jooble only), and CTC VP, Pricing & Promotions (Jooble only; above the Head-of band). Postobón JOB-0144 is still live on Magneto (published 2026-11-12) even though it is marked inactive. No new Colombia roles today, and the Colombia CPG watchlist checks were search-based because those careers sites do not render."
+}
