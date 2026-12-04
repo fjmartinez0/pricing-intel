@@ -1,0 +1,51 @@
+{
+  "run_date": "2026-12-04",
+  "searches_run": 59,
+  "searches_by_country": { "Canada": 25, "Colombia": 17, "United States": 17 },
+  "watchlist_checked": [
+    "EY", "Deloitte", "PwC", "KPMG", "McKinsey Montreal", "Fasken", "Blue J", "FLO", "C.A.T. North America", "MongoDB Toronto",
+    "Rappi", "Mercado Libre", "Uber", "DiDi", "Grupo Éxito", "Falabella", "Alegra", "Holcim Colombia",
+    "Veeam", "Workday", "Autodesk", "Zendesk", "Box", "Dropbox"
+  ],
+  "new_opportunities": [
+    {
+      "company": "Nielsen", "title": "Pricing & Monetization Strategist / Manager", "business_unit": "Gracenote – Global Pricing & Monetization", "category": "Monetization",
+      "country": "United States", "city": "New York", "location_note": "Posting location is New York, NY 10010 with the remote flag set; job copies describe it as US remote.",
+      "work_mode": "Remote", "work_model": "Remote (SmartRecruiters location: remote yes, hybrid no)", "salary_advertised": "$105,600 to $196,240 per year (USD base)",
+      "employer_posting_date": "2026-11-25", "official_url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017095529-pricing-monetization-strategist-manager-", "secondary_url": "https://freehire.me/jobs/pricing-monetization-strategist-manager-nielsen-3v6nwj7b", "requisition_id": "71734628-20261120",
+      "summary": "Owns pricing strategy and execution for an assigned Gracenote metadata and content-data portfolio: rate card refreshes, pricing models and discount guidelines, Deal Desk guidance and new-product pricing frameworks; reports to the Sr. Director, Global Pricing & Monetization Strategy.",
+      "pricing_focus": "B2B data-licensing rate cards and value-based pricing",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope", "scope_note": "Individual contributor at manager level with a stated path to people leadership. A second requisition with the same title (71734632-20261120, released 2026-11-30) is listed separately.", "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Nielsen", "title": "Pricing & Monetization Strategist / Manager", "business_unit": "Global Pricing & Monetization (assigned BU or product portfolio)", "category": "Monetization",
+      "country": "United States", "city": "New York", "location_note": "Posting location is New York, NY 10010 with the remote flag set.",
+      "work_mode": "Remote", "work_model": "Remote (SmartRecruiters location: remote yes, hybrid no)", "salary_advertised": "$105,600 to $196,240 per year (USD base)",
+      "employer_posting_date": "2026-11-30", "official_url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017127076-pricing-monetization-strategist-manager-", "secondary_url": null, "requisition_id": "71734632-20261120",
+      "summary": "Leads pricing strategy and execution for an assigned Nielsen business unit or product portfolio: annual rate card refresh, pricing models and scenario tools, realization and discount reporting, and pricing guidance for Deal Desk and new launches.",
+      "pricing_focus": "B2B media-measurement rate cards and price realization",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope", "scope_note": "Distinct requisition from 71734628-20261120 (Gracenote version). Same title and pay range; the description read today refers to an 'assigned BU or product portfolio' rather than naming Gracenote, so it may cover a different Nielsen portfolio.", "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Sonepar USA", "title": "Director Pricing", "business_unit": "Pricing (business-unit pricing strategy, SPAs and rebates)", "category": "Pricing",
+      "country": "United States", "city": "Denver", "location_note": "Can also be based at the Mesa, AZ facility.",
+      "work_mode": "Unknown", "work_model": "Not stated", "salary_advertised": "Not stated",
+      "employer_posting_date": "2026-11-21", "official_url": null, "secondary_url": "https://freehire.me/jobs/director-pricing-sonepar-y2ocqoq6", "requisition_id": null,
+      "summary": "Sets and governs pricing strategy for a Sonepar electrical-distribution business unit: approval authority, special pricing agreements, rebate and vendor programs, margin-leakage dashboards, override audits, and pricing guidance to sales and branch leaders.",
+      "pricing_focus": "Industrial distribution pricing governance, SPAs and rebates",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "borderline", "scope_note": "Job-level copy says SAP SuccessFactors source and lists work type 'Contract' while the benefits text refers to full-time associates; employment type needs confirming. No Sonepar careers page for this title was found (The Muse shows other Sonepar pricing roles but not this one). Requirements: 8+ years in pricing/sales ops/finance and 5+ years of pricing leadership.", "strategy_confidence": "Low"
+    }
+  ],
+  "url_updates": [
+    {
+      "id": "JOB-0179", "official_url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Revenue-Management-Manager_R260032035", "requisition_id": "R260032035",
+      "note": "Found via the Workday CXS endpoint (bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/job/Toronto-ON-CAN/Revenue-Management-Manager_R260032035): title 'Revenue Management Manager', Toronto, ON, CAN, startDate 2026-11-24, canApply true. Same title, location and posting date as the freehire copy. Conflict to flag: BMO's Phenom page (jobs.bmo.com/ca/en/job/R260032035) says the position has been filled."
+    }
+  ],
+  "strategy_updates": [],
+  "people": [],
+  "notes": "Searched EN/FR/ES across Canada, Colombia and the US, plus elempleo pricing, revenue-growth and revenue-management pages, and the group-5 watchlist. Three new US roles (Nielsen x2 with official SmartRecruiters links; Sonepar borderline, no official link). No new eligible Canada or Colombia roles. No strategy records: Nielsen and Sonepar are US-only and not software. Flags: (1) Dropbox Greenhouse API still lists 8275002 Director of Pricing and Packaging (updated 2026-12-01), but JOB-0120 is marked inactive, so the checker is likely wrong. (2) Postobón Magneto job 1135473 (JOB-0144, marked inactive as unconfirmed) still renders with its 2026-11-12 date. (3) Skipped: Procore Pricing Strategy Manager (Remote), removed 2026-12-03; Workday Field Pricing Manager JR-0110847, application deadline 2026-12-03; Varicent Director, Pricing Strategy and Operations (deal-desk role); Oceanex Pricing/Business Analyst (freight rate-quoting and billing); Barry Callebaut Pricing Director LATAM (São Paulo); Grupo Bimbo Gerente Global RGM (Mexico City); PwC Canada 'Pricing Strategy and Commerciality' Senior Manager in Toronto, seen only on hirenata (522 error) and not confirmed. Watchlist coverage was thin for KPMG, McKinsey, Fasken, FLO and Uber (web search only, nothing found); the Blue J Gem board rendered empty."
+}
