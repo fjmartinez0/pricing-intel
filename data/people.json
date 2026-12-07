@@ -302,5 +302,21 @@
     "found_via": "MarketBeat via Yahoo Finance, Q3 2026 earnings call summary, read 2026-12-03",
     "first_seen": "2026-12-03",
     "notes": "Not identified as the hiring manager; the postings name no reporting manager for Pricing Operations."
+  },
+  {
+    "id": "PERSON-0020",
+    "name": "Ian Hassard",
+    "title": "Chief Product Officer",
+    "company": "Sectigo",
+    "contact_type": "relevant_contact",
+    "relationship": "Executive the role reports to (the posting says the Director, Pricing Operations reports directly to the Chief Product Officer)",
+    "relevance": "Leads Sectigo's product strategy and the Sectigo Certificate Manager platform as CPO, and per the posting is the direct manager of the Director, Pricing Operations.",
+    "opportunity_id": "JOB-0187",
+    "linkedin_profile": null,
+    "verification": "Sectigo press release announcing his appointment as Chief Product Officer (dated 2026-09-01 per search results) and Sectigo leadership page listing him in the role; the job posting states the role reports to the CPO",
+    "evidence_url": "https://www.sectigo.com/about/leadership/ian-hassard",
+    "found_via": "Sectigo leadership page and appointment announcement, via web search on 2026-12-07",
+    "first_seen": "2026-12-07",
+    "notes": "Not a confirmed poster. Sectigo's site also lists Mark Bilger as Chief Product and Engineering Officer, so the exact reporting line should be confirmed."
   }
 ]

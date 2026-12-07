@@ -4340,5 +4340,102 @@
     ],
     "industry": "Retail",
     "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0126",
+    "company": "Sectigo",
+    "business_unit": "Product Management – Pricing Operations",
+    "baseline_date": "2026-12-07",
+    "last_updated": "2026-12-07",
+    "pricing_theme": "Moving from per-certificate SSL list pricing toward SaaS certificate-lifecycle subscriptions sold heavily through partners, with free automation bundled into every certificate",
+    "current_model": "Published per-certificate annual list prices on sectigo.com (e.g. single-domain DV $120, OV $250, EV $390, multi-domain DV $335, wildcard DV $630 per PricingSaaS capture of 2026-12-07); Sectigo Certificate Manager (SCM) sold as SCM Pro for SMB/mid-market and SCM Enterprise at custom pricing; partners can resell subscription CLM, including pay-per-domain certificate-as-a-service and a multi-tenant Partner Platform with per-tenant billing.",
+    "posting_evidence": [
+      "Director, Pricing Operations, released 2026-12-01 on SmartRecruiters (REF443E); remote, based in Canada (Ottawa listing) or the US (Scottsdale twin); salary not yet determined",
+      "Reports directly to the Chief Product Officer and sits in Product Management; an individual contributor who owns pricing decisions subject to executive approval",
+      "Mandate: evaluate pricing performance using transaction data, purchasing patterns and win/loss insight; design offers, packaging and upgrade paths to grow SaaS and annual contract value",
+      "Owns partner pricing structures and margin policies, discount guidelines and exception processes; 3+ years of partner/channel pricing required, plus 7+ years owning B2B SaaS pricing or commercial operations",
+      "Implements changes with Product, Finance, Sales, partner teams and Revenue Operations, and maintains pricing dashboards"
+    ],
+    "news": [
+      {
+        "date": "2026-11-22",
+        "summary": "Sectigo's pricing page added free automatic certificate renewals ('coming soon') to its DV, OV and EV SSL cards and changed the banner to say every SSL certificate includes free automation, with no list-price change recorded.",
+        "source": "PricingSaaS",
+        "url": "https://pricingsaas.com/companies/sectigo/diffs/2026W48"
+      }
+    ],
+    "interpretation": "Inference: Sectigo is using automation as a bundled value add to defend per-certificate SSL prices as certificate lifetimes shrink and renewals multiply, while steering growth toward subscription CLM (SCM) and partner-delivered managed services. A pricing-operations director reporting to the CPO, with explicit partner-margin and discount-exception ownership, suggests the company needs governance over a channel-heavy price book and a clearer upgrade path from single certificates to SCM subscriptions. The 'free automation' change one week before the posting points to packaging work already in motion that this hire would measure and refine.",
+    "open_questions": [
+      "How will free automation on retail SSL certificates be fenced from SCM Pro so it does not cannibalize the subscription upgrade path?",
+      "What share of revenue flows through partners and resellers, and how much discount-exception leakage exists today?",
+      "Is there budget for a team, or does this individual contributor rely on RevOps and Finance for pricing analytics and tooling?"
+    ],
+    "caveat": "Based on one posting and a third-party pricing-page tracker; Sectigo is private, so there are no filings or earnings commentary on pricing outcomes.",
+    "confidence": "Medium",
+    "linked_job_ids": [
+      "JOB-0187"
+    ],
+    "industry": "Software",
+    "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0127",
+    "company": "Eve",
+    "business_unit": "Growth and Monetization",
+    "baseline_date": "2026-12-07",
+    "last_updated": "2026-12-07",
+    "pricing_theme": "Building a first formal pricing and packaging function to launch a new value-metric pricing model for AI legal software",
+    "current_model": null,
+    "posting_evidence": [
+      "Senior Manager, Pricing and Packaging, first published 2026-11-30 on Greenhouse (req 154); hybrid in San Francisco or San Mateo; USD 180,000–240,000",
+      "Reports to the VP of Growth and Monetization; owns day-to-day pricing for all Eve products: list prices, tiers, bundles, usage units and add-ons",
+      "Will help design and roll out a new pricing model (value metrics, unit pricing, tier thresholds) with a migration path for existing customers, plus renewal uplifts and legacy-plan migrations",
+      "Builds margin models with Finance that account for AI inference and document-processing costs; keeps CPQ, billing and the rate card aligned with RevOps and Deal Desk",
+      "Asks for hands-on usage-based or hybrid pricing experience (ideally AI products) and comfort 'building where no playbook exists'"
+    ],
+    "news": [],
+    "interpretation": "Inference: Eve appears to be moving from a simpler subscription toward a usage- or value-metric model because AI inference and document-processing costs scale with case volume, not just seats. The posting's emphasis on installed-base migration, renewal uplifts and AI-cost margin models suggests the company wants to protect gross margin and capture more value from heavy users after rapid customer growth. For the hire, this is a build role: defining the priceable unit, running the migration and getting Sales enablement and CPQ in place, with limited existing pricing infrastructure.",
+    "open_questions": [
+      "What is the intended value metric (per attorney, per case, per document or per outcome), and how will existing customers be migrated?",
+      "How large is the gap between AI inference cost and current price for the heaviest users?",
+      "Will the role grow into a team, or stay a single pricing owner under the VP of Growth and Monetization?"
+    ],
+    "caveat": "Eve does not publish pricing and no pricing news from the last three months was found; the analysis rests on the posting alone.",
+    "confidence": "Medium",
+    "linked_job_ids": [
+      "JOB-0188"
+    ],
+    "industry": "Software",
+    "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0128",
+    "company": "PCS FOR ALL SAS",
+    "business_unit": "Procurement & Pricing",
+    "baseline_date": "2026-12-07",
+    "last_updated": "2026-12-07",
+    "pricing_theme": "Combining procurement and pricing under one director to protect distributor margins against import costs, FX and slow-moving stock",
+    "current_model": null,
+    "posting_evidence": [
+      "Director(a) de Procurement & Pricing, published 2026-12-04 on elempleo; Bogotá, hybrid; COP 6–8 million per month; indefinite full-time contract; reports to the General Manager",
+      "Objective: make purchasing and pricing decisions that balance commercial competitiveness, inventory availability, turnover and profitability",
+      "Sets and updates competitive selling prices from costs, margins, inventory and market conditions, and structures special commercial proposals while protecting margin",
+      "Also owns market intelligence, demand planning, international supplier negotiation, import-cost and exchange-rate analysis, and slow-moving inventory reduction",
+      "Tools: advanced Excel cost modelling and AI tools for analysis and automation; English B2+"
+    ],
+    "news": [],
+    "interpretation": "Inference: as a B2B importer and wholesaler of computer equipment, the company's margin depends on landed cost, the peso exchange rate and inventory age, so it wants a single owner who links buying decisions to price setting. The role is closer to commercial margin management in distribution than to strategic pricing design: prices are likely cost-plus with competitive checks and deal-by-deal exceptions. For a pricing specialist, the opportunity is to bring structure (price lists, deal guardrails, FX pass-through rules), but much of the job will be procurement and inventory work.",
+    "open_questions": [
+      "How are list prices set today (cost-plus, competitor matching, vendor MAP), and how often are they updated for FX moves?",
+      "What share of revenue comes from special deals or tenders, and who approves exceptions?",
+      "Does the role have analysts or systems support, or is it a single-person function?"
+    ],
+    "caveat": "Small private company with no public pricing information or news; based only on one job-board posting.",
+    "confidence": "Low",
+    "linked_job_ids": [
+      "JOB-0190"
+    ],
+    "industry": "Technology distribution",
+    "analysis_status": "analyzed"
   }
 ]

@@ -1,0 +1,202 @@
+{
+  "run_date": "2026-12-07",
+  "searches_run": 61,
+  "searches_by_country": { "Canada": 24, "Colombia": 18, "United States": 19 },
+  "watchlist_checked": ["Ubisoft", "Clio", "Lightspeed", "Shopify", "Autodesk", "Wealthsimple", "Visa", "Twilio", "Mastercard", "Addi", "Salesforce", "Microsoft", "Adobe", "Atlassian", "ServiceNow"],
+  "new_opportunities": [
+    {
+      "company": "Sectigo",
+      "title": "Director, Pricing Operations",
+      "business_unit": "Product Management (reports to the Chief Product Officer)",
+      "category": "Pricing",
+      "country": "Canada",
+      "city": "Ottawa",
+      "location_note": "SmartRecruiters location Ottawa, ON with remote flag; the description says remote, based in the U.S. or Canada. A US twin with the same refNumber REF443E is posted for Scottsdale, AZ (SmartRecruiters 3743990017146617).",
+      "work_mode": "Remote",
+      "work_model": "Remote (SmartRecruiters: remote true, hybrid false); role is remote and based in either the U.S. or Canada",
+      "salary_advertised": "Not stated (posting says the targeted compensation package has yet to be determined)",
+      "employer_posting_date": "2026-12-01",
+      "official_url": "https://jobs.smartrecruiters.com/Sectigo/3743990017146866-director-pricing-operations-",
+      "secondary_url": "https://www.builtinchicago.org/job/director-pricing-operations/12629356",
+      "requisition_id": "REF443E",
+      "summary": "Individual-contributor director who owns Sectigo's SaaS and partner/channel pricing: evaluates pricing performance, designs packaging and upgrade paths to lift ACV, sets partner margin and discount policies and exception processes, models proposals for executive approval and runs implementation with Product, Finance, Sales and RevOps.",
+      "pricing_focus": "B2B SaaS certificate-lifecycle pricing, packaging and partner/channel margin governance",
+      "level_band": "manager_plus",
+      "level": null,
+      "scope_fit": "in_scope",
+      "scope_note": "SmartRecruiters API shows the posting active, released 2026-12-01, department Product Management, Mid-Senior level. Asks for 7+ years owning pricing, monetization or commercial operations for B2B SaaS and 3+ years of partner/channel pricing. Individual contributor despite the Director title.",
+      "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Eve",
+      "title": "Senior Manager, Pricing and Packaging",
+      "business_unit": "Growth and Monetization (reports to the VP of Growth and Monetization)",
+      "category": "Pricing",
+      "country": "United States",
+      "city": "San Francisco",
+      "location_note": "Also listed for San Mateo, CA (hybrid)",
+      "work_mode": "Hybrid",
+      "work_model": "San Francisco (Hybrid); San Mateo, CA (Hybrid)",
+      "salary_advertised": "US Salary Range: $180,000 — $240,000 USD",
+      "employer_posting_date": "2026-11-30",
+      "official_url": "https://job-boards.greenhouse.io/eve/jobs/4526539009",
+      "secondary_url": "https://zapply.jobs/jobs/b8a59133-670c-457c-b291-0f11b2d10016/",
+      "requisition_id": "154",
+      "summary": "Runs day-to-day pricing and packaging for all Eve products (list prices, tiers, bundles, usage units, add-ons), helps design and roll out a new pricing model with value metrics and a customer migration path, keeps CPQ/billing/rate card aligned, sets launch pricing with AI-cost margin models, and plans renewal uplifts and legacy-plan migrations.",
+      "pricing_focus": "New usage-based/hybrid pricing model for an AI legal SaaS product",
+      "level_band": "manager_plus",
+      "level": null,
+      "scope_fit": "in_scope",
+      "scope_note": "Greenhouse API: first published 2026-11-30, requisition 154. Asks for 4+ years in pricing, monetization, strategy or finance at a B2B SaaS company, including shipping a new pricing model and an installed-base price increase.",
+      "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Salesforce",
+      "title": "Sr. Manager, Pricing Analytics & Strategy",
+      "business_unit": "Corporate Strategy",
+      "category": "Pricing",
+      "country": "United States",
+      "city": "Seattle",
+      "location_note": "Salesforce Bellevue, WA office (929 108th Avenue NE); an August 2026 version also listed San Francisco",
+      "work_mode": "In person",
+      "work_model": "In-Office (Built In listing)",
+      "salary_advertised": "$150,100-$227,000 base annually; $180,200-$247,900 in select San Francisco and New York City metro cities",
+      "employer_posting_date": null,
+      "official_url": null,
+      "secondary_url": "https://www.builtinseattle.com/job/sr-manager-pricing-analytics-strategy/12026305",
+      "requisition_id": null,
+      "summary": "Measures the impact of Salesforce's pricing and monetization initiatives, defines KPIs and builds dashboards and automated reporting (with AI tools), identifies monetization growth drivers, and creates guidance and tools for Deal Desk, renewals teams and field sellers.",
+      "pricing_focus": "Pricing analytics and monetization measurement for enterprise SaaS",
+      "level_band": "manager_plus",
+      "level": null,
+      "scope_fit": "borderline",
+      "scope_note": "Built In Seattle shows it posted about one month ago (early November 2026) with no removal notice. An earlier version with a near-identical title ('Senior Manager, Pricing Analytics & Strategy', posted 2026-08-06) is marked closed on the Omega VP board, so this looks like a repost. Analytics-heavy, but pricing is the explicit core. No careers.salesforce.com or Workday page found, so official_url is null. Asks for 8+ years.",
+      "strategy_confidence": "Low"
+    },
+    {
+      "company": "PCS FOR ALL SAS",
+      "title": "Director(a) de Procurement & Pricing",
+      "business_unit": "Procurement & Pricing (reports to the General Manager)",
+      "category": "Pricing",
+      "country": "Colombia",
+      "city": "Bogotá",
+      "location_note": null,
+      "work_mode": "Hybrid",
+      "work_model": "Híbrido (elempleo listing)",
+      "salary_advertised": "$6 a $8 millones COP (monthly, as listed on elempleo)",
+      "employer_posting_date": "2026-12-04",
+      "official_url": null,
+      "secondary_url": "https://www.elempleo.com/co/ofertas-trabajo/directora-de-procurement-pricing-1886806889",
+      "requisition_id": "1886806889",
+      "summary": "Sets and updates competitive selling prices for a B2B computer-equipment importer/distributor based on cost, margin, inventory and market conditions, structures special commercial proposals, and runs international procurement, demand planning and inventory optimization.",
+      "pricing_focus": "Distributor list and deal pricing tied to import costs, FX and inventory turnover",
+      "level_band": "manager_plus",
+      "level": null,
+      "scope_fit": "borderline",
+      "scope_note": "Title says Pricing, but roughly half the mandate is procurement, sourcing and inventory, and it asks for 5–7 years in purchasing, costing, sourcing and pricing at importers/distributors. Director title at a modest salary (COP 6–8M/month); the listing labels the level 'Profesional'. Indefinite full-time contract. Posted by the named employer on elempleo (offer code used as requisition ID); no employer careers page found.",
+      "strategy_confidence": "Low"
+    }
+  ],
+  "url_updates": [],
+  "strategy_updates": [
+    {
+      "id": null,
+      "company": "Sectigo",
+      "business_unit": "Product Management – Pricing Operations",
+      "pricing_theme": "Moving from per-certificate SSL list pricing toward SaaS certificate-lifecycle subscriptions sold heavily through partners, with free automation bundled into every certificate",
+      "current_model": "Published per-certificate annual list prices on sectigo.com (e.g. single-domain DV $120, OV $250, EV $390, multi-domain DV $335, wildcard DV $630 per PricingSaaS capture of 2026-12-07); Sectigo Certificate Manager (SCM) sold as SCM Pro for SMB/mid-market and SCM Enterprise at custom pricing; partners can resell subscription CLM, including pay-per-domain certificate-as-a-service and a multi-tenant Partner Platform with per-tenant billing.",
+      "industry": "Software",
+      "posting_evidence": [
+        "Director, Pricing Operations, released 2026-12-01 on SmartRecruiters (REF443E); remote, based in Canada (Ottawa listing) or the US (Scottsdale twin); salary not yet determined",
+        "Reports directly to the Chief Product Officer and sits in Product Management; an individual contributor who owns pricing decisions subject to executive approval",
+        "Mandate: evaluate pricing performance using transaction data, purchasing patterns and win/loss insight; design offers, packaging and upgrade paths to grow SaaS and annual contract value",
+        "Owns partner pricing structures and margin policies, discount guidelines and exception processes; 3+ years of partner/channel pricing required, plus 7+ years owning B2B SaaS pricing or commercial operations",
+        "Implements changes with Product, Finance, Sales, partner teams and Revenue Operations, and maintains pricing dashboards"
+      ],
+      "news": [
+        {
+          "date": "2026-11-22",
+          "summary": "Sectigo's pricing page added free automatic certificate renewals ('coming soon') to its DV, OV and EV SSL cards and changed the banner to say every SSL certificate includes free automation, with no list-price change recorded.",
+          "source": "PricingSaaS",
+          "url": "https://pricingsaas.com/companies/sectigo/diffs/2026W48"
+        }
+      ],
+      "interpretation": "Inference: Sectigo is using automation as a bundled value add to defend per-certificate SSL prices as certificate lifetimes shrink and renewals multiply, while steering growth toward subscription CLM (SCM) and partner-delivered managed services. A pricing-operations director reporting to the CPO, with explicit partner-margin and discount-exception ownership, suggests the company needs governance over a channel-heavy price book and a clearer upgrade path from single certificates to SCM subscriptions. The 'free automation' change one week before the posting points to packaging work already in motion that this hire would measure and refine.",
+      "open_questions": [
+        "How will free automation on retail SSL certificates be fenced from SCM Pro so it does not cannibalize the subscription upgrade path?",
+        "What share of revenue flows through partners and resellers, and how much discount-exception leakage exists today?",
+        "Is there budget for a team, or does this individual contributor rely on RevOps and Finance for pricing analytics and tooling?"
+      ],
+      "caveat": "Based on one posting and a third-party pricing-page tracker; Sectigo is private, so there are no filings or earnings commentary on pricing outcomes.",
+      "confidence": "Medium",
+      "linked_job_refs": ["new:0"]
+    },
+    {
+      "id": null,
+      "company": "Eve",
+      "business_unit": "Growth and Monetization",
+      "pricing_theme": "Building a first formal pricing and packaging function to launch a new value-metric pricing model for AI legal software",
+      "current_model": null,
+      "industry": "Software",
+      "posting_evidence": [
+        "Senior Manager, Pricing and Packaging, first published 2026-11-30 on Greenhouse (req 154); hybrid in San Francisco or San Mateo; USD 180,000–240,000",
+        "Reports to the VP of Growth and Monetization; owns day-to-day pricing for all Eve products: list prices, tiers, bundles, usage units and add-ons",
+        "Will help design and roll out a new pricing model (value metrics, unit pricing, tier thresholds) with a migration path for existing customers, plus renewal uplifts and legacy-plan migrations",
+        "Builds margin models with Finance that account for AI inference and document-processing costs; keeps CPQ, billing and the rate card aligned with RevOps and Deal Desk",
+        "Asks for hands-on usage-based or hybrid pricing experience (ideally AI products) and comfort 'building where no playbook exists'"
+      ],
+      "news": [],
+      "interpretation": "Inference: Eve appears to be moving from a simpler subscription toward a usage- or value-metric model because AI inference and document-processing costs scale with case volume, not just seats. The posting's emphasis on installed-base migration, renewal uplifts and AI-cost margin models suggests the company wants to protect gross margin and capture more value from heavy users after rapid customer growth. For the hire, this is a build role: defining the priceable unit, running the migration and getting Sales enablement and CPQ in place, with limited existing pricing infrastructure.",
+      "open_questions": [
+        "What is the intended value metric (per attorney, per case, per document or per outcome), and how will existing customers be migrated?",
+        "How large is the gap between AI inference cost and current price for the heaviest users?",
+        "Will the role grow into a team, or stay a single pricing owner under the VP of Growth and Monetization?"
+      ],
+      "caveat": "Eve does not publish pricing and no pricing news from the last three months was found; the analysis rests on the posting alone.",
+      "confidence": "Medium",
+      "linked_job_refs": ["new:1"]
+    },
+    {
+      "id": null,
+      "company": "PCS FOR ALL SAS",
+      "business_unit": "Procurement & Pricing",
+      "pricing_theme": "Combining procurement and pricing under one director to protect distributor margins against import costs, FX and slow-moving stock",
+      "current_model": null,
+      "industry": "Technology distribution",
+      "posting_evidence": [
+        "Director(a) de Procurement & Pricing, published 2026-12-04 on elempleo; Bogotá, hybrid; COP 6–8 million per month; indefinite full-time contract; reports to the General Manager",
+        "Objective: make purchasing and pricing decisions that balance commercial competitiveness, inventory availability, turnover and profitability",
+        "Sets and updates competitive selling prices from costs, margins, inventory and market conditions, and structures special commercial proposals while protecting margin",
+        "Also owns market intelligence, demand planning, international supplier negotiation, import-cost and exchange-rate analysis, and slow-moving inventory reduction",
+        "Tools: advanced Excel cost modelling and AI tools for analysis and automation; English B2+"
+      ],
+      "news": [],
+      "interpretation": "Inference: as a B2B importer and wholesaler of computer equipment, the company's margin depends on landed cost, the peso exchange rate and inventory age, so it wants a single owner who links buying decisions to price setting. The role is closer to commercial margin management in distribution than to strategic pricing design: prices are likely cost-plus with competitive checks and deal-by-deal exceptions. For a pricing specialist, the opportunity is to bring structure (price lists, deal guardrails, FX pass-through rules), but much of the job will be procurement and inventory work.",
+      "open_questions": [
+        "How are list prices set today (cost-plus, competitor matching, vendor MAP), and how often are they updated for FX moves?",
+        "What share of revenue comes from special deals or tenders, and who approves exceptions?",
+        "Does the role have analysts or systems support, or is it a single-person function?"
+      ],
+      "caveat": "Small private company with no public pricing information or news; based only on one job-board posting.",
+      "confidence": "Low",
+      "linked_job_refs": ["new:3"]
+    }
+  ],
+  "people": [
+    {
+      "name": "Ian Hassard",
+      "title": "Chief Product Officer",
+      "company": "Sectigo",
+      "contact_type": "relevant_contact",
+      "relationship": "Executive the role reports to (the posting says the Director, Pricing Operations reports directly to the Chief Product Officer)",
+      "relevance": "Leads Sectigo's product strategy and the Sectigo Certificate Manager platform as CPO, and per the posting is the direct manager of the Director, Pricing Operations.",
+      "opportunity_ref": "new:0",
+      "linkedin_profile": null,
+      "verification": "Sectigo press release announcing his appointment as Chief Product Officer (dated 2026-09-01 per search results) and Sectigo leadership page listing him in the role; the job posting states the role reports to the CPO",
+      "evidence_url": "https://www.sectigo.com/about/leadership/ian-hassard",
+      "found_via": "Sectigo leadership page and appointment announcement, via web search on 2026-12-07",
+      "notes": "Not a confirmed poster. Sectigo's site also lists Mark Bilger as Chief Product and Engineering Officer, so the exact reporting line should be confirmed."
+    }
+  ],
+  "notes": "Group 1 watchlist plus Canada/Colombia/US searches. New: Sectigo Director, Pricing Operations (Ottawa, Canada/US remote, released 2026-12-01), Eve Senior Manager, Pricing and Packaging (SF, 2026-11-30), Salesforce Sr. Manager, Pricing Analytics & Strategy (Seattle, repost, no official URL), PCS For All Director(a) de Procurement & Pricing (Bogotá, borderline). Flags: LaunchDarkly retitled JOB-0165 (same Greenhouse ID 7978447003) to 'Senior Pricing and Packaging Manager', updated 2026-12-04. Essity 'Revenue Management Lead' Medellín seen on aggregators (about 1 week old) but no employer page could be read, so it was not proposed. Clio Pricing Analyst (REQ-5099), Lightspeed Pricing Manager, Salesforce Toronto Sr Analyst Product & Pricing Ops, Coke Canada Bottling Sr Mgr RGM, Lassonde Pricing & RM Analyst and Mastercard Bogotá Pricing Assurance are all closed or removed. Coveo, Nuvei, Unity, EA, Bancolombia, Davivienda, Nubank and Bold were searched, but nothing relevant came back and their own sites were not opened. No official links found for JOB-0161, JOB-0168 or JOB-0186."
+}
