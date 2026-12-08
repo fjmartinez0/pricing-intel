@@ -1,0 +1,75 @@
+{
+  "run_date": "2026-12-08",
+  "searches_run": 54,
+  "searches_by_country": { "Canada": 25, "Colombia": 15, "United States": 14 },
+  "watchlist_checked": ["Bell", "Rogers", "Telus", "Videotron / Quebecor", "Cogeco", "Air Canada", "Air Transat", "Via Rail", "Bombardier", "CAE", "Claro Colombia", "Movistar Colombia", "Tigo", "Avianca", "LATAM Airlines Colombia", "GHL Hoteles", "Grupo Aval", "Siigo", "Datadog", "Snowflake", "MongoDB", "HubSpot", "Okta", "Cloudflare"],
+  "new_opportunities": [
+    {
+      "company": "Rogers", "title": "Sr Analyst Revenue Management", "business_unit": "Rogers Sports & Media", "category": "Revenue Management",
+      "country": "Canada", "city": "Toronto", "location_note": "1 Mount Pleasant; search list shows 'Toronto, ON, CA +1 more'",
+      "work_mode": "In person", "work_model": "Corporate employees are expected to work onsite", "salary_advertised": "Not stated",
+      "employer_posting_date": "2026-12-03", "official_url": "https://jobs.rogers.com/job/Toronto-Sr-Analyst-Revenue-Management-ON/1455560900/", "secondary_url": null, "requisition_id": "345351",
+      "summary": "Executes the revenue plan for Rogers Media entertainment assets, including audience forecasting, pricing, packaging and yield management across markets and stations.",
+      "pricing_focus": "Advertising inventory pricing and yield management (broadcast media)",
+      "level_band": "analyst", "level": "Senior Analyst",
+      "scope_fit": "in_scope", "scope_note": "Media advertising revenue management, not telecom plan pricing. Posting date taken from the jobs.rogers.com search list.", "strategy_confidence": "Medium"
+    },
+    {
+      "company": "The Campbell's Company", "title": "Sr Director, Revenue Growth Management - Snacks", "business_unit": "Snacks division", "category": "RGM",
+      "country": "United States", "city": "Camden", "location_note": "USA - NJ - Camden",
+      "work_mode": "Unknown", "work_model": "Not stated", "salary_advertised": "$193,000-$265,400 target base salary range (full-time, salaried)",
+      "employer_posting_date": "2026-10-22", "official_url": "https://campbellsoup.wd5.myworkdayjobs.com/en-US/ExternalCareers_GlobalSite/job/USA---NJ---Camden/Sr-Director--Revenue-Growth-Management---Snacks_Req-68917", "secondary_url": null, "requisition_id": "Req-68917",
+      "summary": "Owns the Snacks division RGM agenda: multi-year pricing and price-pack architecture, promotion and trade strategy with Sales, RGM analytics in planning and TPM tooling; leads 4 direct reports in a team of 10.",
+      "pricing_focus": "CPG snacks pricing, PPA and trade promotion",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope", "scope_note": "Reports to the VP, Revenue Growth Management. Workday startDate 2026-10-22 used as posting date; canApply true on 2026-12-08. Separate from JOB-0173 (Manager, RGM Strategy - Salty).", "strategy_confidence": "Low"
+    },
+    {
+      "company": "Ferrara", "title": "VP, Revenue Growth Management", "business_unit": "U.S. portfolio (Revenue Growth & Trade Management)", "category": "RGM",
+      "country": "United States", "city": "Chicago", "location_note": "Global headquarters, Chicago, IL",
+      "work_mode": "Hybrid", "work_model": "In-person attendance for most of the workweek (3 or more days) is essential", "salary_advertised": "$192,450 to $269,383 per year, plus possible annual bonus",
+      "employer_posting_date": null, "official_url": "https://jobs.ferrarausa.com/job/Chicago-VP%2C-Revenue-Growth-Management-IL-60290/1448796300", "secondary_url": null, "requisition_id": "1448796300",
+      "summary": "Leads the U.S. revenue growth management agenda and the Value Maneuver process: pricing, trade investment and promotion strategy, promotion effectiveness, JBP support and RGM tools, and builds the RGM team.",
+      "pricing_focus": "Confectionery pricing, trade and promotion",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope", "scope_note": "Borderline seniority: VP level, above Head of. No posting date on the employer page (upclear CPG jobs lists it as Nov 8). Requisition ID is the numeric job ID from the URL.", "strategy_confidence": "Low"
+    }
+  ],
+  "url_updates": [],
+  "strategy_updates": [
+    {
+      "id": null,
+      "company": "Rogers",
+      "business_unit": "Rogers Sports & Media – Revenue Management (advertising)",
+      "pricing_theme": "Yield-managing broadcast ad inventory as sports ad demand grows and non-sports TV and radio advertising stays soft",
+      "current_model": null,
+      "industry": "Media",
+      "posting_evidence": [
+        "Senior Analyst level, Toronto (1 Mount Pleasant), fully onsite; posted 2026-12-03 per the Rogers job search (req 345351)",
+        "Executes the revenue plan and strategy for all Rogers Media entertainment assets, including audience forecasting, pricing, packaging and product strategy",
+        "Applies pricing and yield management across all markets and stations, with long-, medium- and short-term revenue planning (market assessment, competitive analysis, go-to-market, yield metrics)",
+        "Works across Sales, Traffic, Research and Programming; asks for 3+ years in media or advertising, with broadcast experience central and digital a plus",
+        "No reporting line or team size stated; posting category is Sales & Media"
+      ],
+      "news": [
+        {
+          "date": "2026-10-22",
+          "summary": "Rogers' Q3 2026 MD&A reports Media revenue up 9% to $821 million and adjusted EBITDA up 12% to $84 million, driven by sports revenue, higher Sportsnet advertising and Warner Bros. Discovery subscriber revenue, partly offset by 'ongoing softness in non-sports media advertising'.",
+          "source": "Rogers Communications (SEC filing, Exhibit 99.1)",
+          "url": "https://www.sec.gov/Archives/edgar/data/733099/000073309926000019/rci-09302026xexhibit991.htm"
+        }
+      ],
+      "interpretation": "Rogers Media's ad revenue is splitting: Sportsnet advertising is growing while non-sports (entertainment TV and radio) advertising keeps declining, according to the Q3 filing. Inference: the role covers the entertainment assets, so the job is likely to protect rates and sell-through on shrinking linear inventory through packaging, audience forecasting and yield discipline, not to set list prices. It is an execution and analytics seat inside the media sales organization, not a strategy-setting role.",
+      "open_questions": [
+        "Does the role cover only entertainment TV and radio, or also Sportsnet and digital inventory?",
+        "How much pricing authority does revenue management have against sales over rate cards, bundles and makegoods?",
+        "Which yield or traffic systems and audience currencies (e.g. Numeris) does the team use for forecasting?"
+      ],
+      "caveat": "Based on one analyst posting and segment-level results. Rogers publishes no ad rate cards, and the filing does not break out entertainment advertising revenue.",
+      "confidence": "Medium",
+      "linked_job_refs": ["new:0"]
+    }
+  ],
+  "people": [],
+  "notes": "Searched the BCE, Rogers, Telus, Via Rail, Transat (SmartRecruiters), McCarthy, Scotiabank and AutoTrader (Greenhouse) boards; elempleo pricing, precios and revenue-growth lists; the HubSpot Greenhouse API; upclear CPG jobs; and web searches in EN, FR and ES. Only Bell, Rogers, Telus, Via Rail and Transat were checked on their own boards; Cogeco's search page returned 404, and the other watchlist employers were checked through web searches only. Flags: (1) Procore R0018917 (JOB-0100, inactive since 2026-12-04) shows up on freehire as posted 2026-11-30 and redirects to Workday at a new location, US---North-Carolina/Pricing-Strategy-Manager_R0018917-1. Workday CXS returned 403, so I could not confirm it is live; the checker may want to re-test. (2) These were closed or dead: HubSpot Pricing Strategy Manager POS-19221 (Canada-remote, no longer accepting), Siigo Pricing & Portfolio Manager, Coke Canada Bottling RGM Sr Mgr 1435997800 (filled), Datadog Director Pricing & Monetization (removed April 2026), and Magneto RGM jobs (410). (3) Colombia elempleo results are mostly freight forwarding (excluded). No new Colombia manager-level roles today. No official links were found for JOB-0161, 0168, 0169, 0186, 0189 or 0190."
+}

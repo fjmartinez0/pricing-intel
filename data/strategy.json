@@ -4437,5 +4437,42 @@
     ],
     "industry": "Technology distribution",
     "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0129",
+    "company": "Rogers",
+    "business_unit": "Rogers Sports & Media – Revenue Management (advertising)",
+    "baseline_date": "2026-12-08",
+    "last_updated": "2026-12-08",
+    "pricing_theme": "Yield-managing broadcast ad inventory as sports ad demand grows and non-sports TV and radio advertising stays soft",
+    "current_model": null,
+    "posting_evidence": [
+      "Senior Analyst level, Toronto (1 Mount Pleasant), fully onsite; posted 2026-12-03 per the Rogers job search (req 345351)",
+      "Executes the revenue plan and strategy for all Rogers Media entertainment assets, including audience forecasting, pricing, packaging and product strategy",
+      "Applies pricing and yield management across all markets and stations, with long-, medium- and short-term revenue planning (market assessment, competitive analysis, go-to-market, yield metrics)",
+      "Works across Sales, Traffic, Research and Programming; asks for 3+ years in media or advertising, with broadcast experience central and digital a plus",
+      "No reporting line or team size stated; posting category is Sales & Media"
+    ],
+    "news": [
+      {
+        "date": "2026-10-22",
+        "summary": "Rogers' Q3 2026 MD&A reports Media revenue up 9% to $821 million and adjusted EBITDA up 12% to $84 million, driven by sports revenue, higher Sportsnet advertising and Warner Bros. Discovery subscriber revenue, partly offset by 'ongoing softness in non-sports media advertising'.",
+        "source": "Rogers Communications (SEC filing, Exhibit 99.1)",
+        "url": "https://www.sec.gov/Archives/edgar/data/733099/000073309926000019/rci-09302026xexhibit991.htm"
+      }
+    ],
+    "interpretation": "Rogers Media's ad revenue is splitting: Sportsnet advertising is growing while non-sports (entertainment TV and radio) advertising keeps declining, according to the Q3 filing. Inference: the role covers the entertainment assets, so the job is likely to protect rates and sell-through on shrinking linear inventory through packaging, audience forecasting and yield discipline, not to set list prices. It is an execution and analytics seat inside the media sales organization, not a strategy-setting role.",
+    "open_questions": [
+      "Does the role cover only entertainment TV and radio, or also Sportsnet and digital inventory?",
+      "How much pricing authority does revenue management have against sales over rate cards, bundles and makegoods?",
+      "Which yield or traffic systems and audience currencies (e.g. Numeris) does the team use for forecasting?"
+    ],
+    "caveat": "Based on one analyst posting and segment-level results. Rogers publishes no ad rate cards, and the filing does not break out entertainment advertising revenue.",
+    "confidence": "Medium",
+    "linked_job_ids": [
+      "JOB-0191"
+    ],
+    "industry": "Media",
+    "analysis_status": "analyzed"
   }
 ]
