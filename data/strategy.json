@@ -2283,17 +2283,34 @@
     "company": "Stripe",
     "business_unit": "Product Pricing (Pricing Strategy team, Product Marketing)",
     "baseline_date": "2026-10-28",
-    "last_updated": "2026-10-28",
-    "pricing_theme": "Moving from a single headline card rate to portfolio packaging across payments, billing, usage-based billing and add-ons.",
-    "current_model": "Per-transaction pricing on its pricing page. The Canadian page, read today, lists 2.9% + CA$0.30 per successful domestic card transaction, +0.8% for international cards, +2% when currency conversion is needed and +0.5% for manually entered cards. Custom pricing (IC+, volume and multi-product discounts, country-specific rates) is available for large-volume businesses through sales. Billing costs 0.7% of Billing volume pay-as-you-go, or monthly plans from CA$770/month on a 1-year contract. Metronome usage-based billing has a Startup tier at US$0.04 per 1K ingest events plus 0.8% of billing volume. The US page was not read today.",
+    "last_updated": "2026-12-09",
+    "pricing_theme": "Monetizing more of the platform: extending fees to more payment methods and products, with repricing now run as a recurring, governed calendar.",
+    "current_model": "Per-transaction pricing on its pricing page (Canadian page, read 2026-10-28: 2.9% + CA$0.30 per domestic card transaction, +0.8% international, +2% currency conversion). Custom IC+ and volume pricing via sales. Billing at 0.7% of billing volume pay-as-you-go. Radar is charged per screened transaction at the contracted rate. Not re-read today.",
     "posting_evidence": [
-      "Two open US roles on the Pricing Strategy team, which sits in Product Marketing and is 'responsible for how Stripe prices its products': Portfolio Pricing Strategist (US-remote, $147,200–$220,800, 5–7 yrs, first published 2026-05-04) and Pricing Strategist (South San Francisco/NYC, $122,400–$183,600, 3–5 yrs, first published 2026-09-18).",
-      "The portfolio role's mandate is frameworks for pricing and packaging Stripe products together, tied to long-term commercial goals, informed by willingness-to-pay analysis and competitive benchmarking.",
-      "Both roles build financial models of pricing changes' impact on revenue, margin and user behaviour, and align Finance, Legal, Product and Go-to-Market on proposals.",
-      "Preferred skills name payments and AI/software pricing knowledge plus SQL or AI tooling; the Greenhouse department is '6447 Product Pricing'.",
-      "Other pricing-titled roles on the same board are outside the US or below scope: Deal Pricing (Mexico City), Deal Pricing Strategist APAC (Singapore), and a Product Marketing Manager, Portfolio Pricing who owns the pricing narrative and bundle go-to-market."
+      "GTM Program Manager, Pricing & Product Changes (Remote US, $141,600–$212,400, first published 2026-12-07) runs 'the end-to-end repricing calendar' from proposal and approvals through user notifications, billing implementation and post-launch review, and validates affected users with Product, Data Science, Pricing and Billing.",
+      "Market Researcher, Pricing Strategy (US remote or Canada, $154,200–$231,200, first published 2026-12-08) sits in UX Research and runs pricing and packaging studies (conjoint, Gabor-Granger, MaxDiff, Van Westendorp) to inform 'price meters, price levels, bundling', explicitly 'balancing commercial results against fairness' for users.",
+      "Both were posted within a day of each other, in December 2026, alongside an Engineering Manager, Adaptive Pricing role (first published 2026-11-11), which suggests the pricing function is being built out across research, rollout operations and product.",
+      "The GTM role also covers default-on changes and deprecations with Legal and User Communications, which means repricing of existing users is frequent enough to need a dedicated owner."
     ],
     "news": [
+      {
+        "date": "2026-11-02",
+        "summary": "A pricing-page tracker recorded Stripe replacing its flat $1.50 Global Payouts fee with a free monthly allowance of domestic payouts plus per-rail fees, adding a $15 non-refundable dispute appeal fee, and removing the $2.00 per-wire Treasury funding option.",
+        "source": "PricingSaaS",
+        "url": "https://pricingsaas.com/companies/stripe/diffs/2026W45"
+      },
+      {
+        "date": "2026-10-21",
+        "summary": "Stripe extended Radar fees to all supported payment methods (wallets, BNPL, bank debits, stablecoins) and to every Billing subscription renewal, effective 21 Oct 2026 for earlier notices and 22 Jan 2027 for October notices, with an opt-out for newly covered methods.",
+        "source": "Stripe Support",
+        "url": "https://support.stripe.com/questions/updates-to-radar-for-lpms-and-billing-coverage-and-pricing-(october-2026)"
+      },
+      {
+        "date": "2026-10-14",
+        "summary": "Stripe Data Pipeline added real-time Postgres sync at $0.0025 per row (5,000 rows free per month) or $100/month including 50,000 rows; warehouse sync stays at $65 monthly or $50 annually.",
+        "source": "PricingSaaS",
+        "url": "https://pricingsaas.com/news/article/stripe-adds-real-time-postgres-sync-to-data-pipeline-at-0-0025-per-row"
+      },
       {
         "date": "2026-10-01",
         "summary": "Stripe cut Australian domestic card fees on standard pricing from 1.70% to 1.65% (+A$0.30 online, +A$0.10 Terminal) effective 1 Oct 2026, and will cut international card fees from 3.50% to 2.80% from 1 Apr 2027, passing on the Reserve Bank of Australia's lower interchange caps.",
@@ -2307,17 +2324,19 @@
         "url": "https://pricingsaas.com/news/article/stripe-adds-329-reader-t600-to-terminal-lineup-revamps-treasury-perks"
       }
     ],
-    "interpretation": "Inference: Stripe is hiring for cross-product packaging, not single-product price points. The portfolio role explicitly covers pricing products together, and the pricing page now spans payments, Billing, Metronome usage metering, Tax and Data Pipeline, each with its own metric. The frequent pricing-page changes and the pass-through of regulated interchange cuts in Australia suggest a team that moves often and works under regulatory and competitive pressure on the core payments rate. That makes bundles and attach-rate pricing more important levers. For a candidate, the roles are influence-heavy individual-contributor positions inside Product Marketing rather than people-management roles.",
+    "interpretation": "Inference: Stripe is pulling more revenue out of existing products rather than raising headline card rates. It is widening fee coverage (Radar on all methods and renewals), adding new metered fees (appeals, per-row sync) and restructuring flat fees into per-rail ones. That many changes to existing users explains why it now needs a dedicated repricing-calendar owner and a pricing researcher focused on fairness and willingness to pay. For candidates, the Product Pricing team looks to be gaining execution and research support around it, so strategy roles there should have more capacity to ship changes.",
     "open_questions": [
-      "Who owns final pricing decisions: the Product Pricing team, product GMs or Finance? How does the team work with the separate Deal Pricing function on IC+ and custom contracts?",
-      "Is the portfolio work aimed at bundling Billing/Metronome/Tax with payments for small self-serve users, enterprise custom deals, or both?",
-      "How are AI-company customers on usage-based models (via Metronome) priced against Stripe's own payments take-rate?"
+      "How many repricing cycles run per year, and who has final sign-off on changes to existing users: Product Pricing, the product GMs or Finance?",
+      "Will the pricing research program be used for new AI and usage-based products (Metronome, Data Pipeline) or mainly to defend payments take rate?",
+      "How are opt-outs and approved customer exceptions tracked so they do not erode the realized uplift?"
     ],
-    "caveat": "Current-model facts come from Stripe's Canadian pricing page, not the US page. One news item comes from a third-party pricing-page tracker, and I read no earnings or strategy commentary from Stripe, which is private.",
+    "caveat": "Two of the three news items come from a third-party pricing-page tracker rather than Stripe. Stripe is private, so there is no earnings commentary to confirm the revenue intent behind these changes.",
     "confidence": "Medium",
     "linked_job_ids": [
       "JOB-0102",
-      "JOB-0103"
+      "JOB-0103",
+      "JOB-0195",
+      "JOB-0196"
     ],
     "industry": "Software",
     "analysis_status": "analyzed"
@@ -4473,6 +4492,90 @@
       "JOB-0191"
     ],
     "industry": "Media",
+    "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0130",
+    "company": "Stripe",
+    "business_unit": "Deal Pricing (Global Business Services), AMER",
+    "baseline_date": "2026-12-09",
+    "last_updated": "2026-12-09",
+    "pricing_theme": "Standardizing negotiated-deal pricing for large AMER users with margin guidance and deal-attractiveness frameworks.",
+    "current_model": "Large-volume businesses can get custom pricing (IC+, volume and multi-product discounts, country-specific rates) through sales; standard users pay published per-transaction rates. Read on the Canadian pricing page on 2026-10-28, not re-read today.",
+    "posting_evidence": [
+      "Deal Pricing Lead (SF, NYC, Seattle, Chicago or Remote US; $160,200–$240,400; first published 2026-12-07); 8+ years in finance or deal pricing, investment banking or consulting.",
+      "Deal Pricing is described as a global function in Global Business Services serving Go-to-Market teams; the AMER team covers the US, Canada and Latin America.",
+      "Mandate: define and implement pricing and margin guidance, identify levers for financial uplift, and build frameworks for judging a deal's attractiveness aligned with the long-range plan.",
+      "A separate US-remote 'Deal Pricing' role (first published 2026-11-17) builds deal-economics tools, pricing dashboards and Quote-to-Cash requirements, so the team is adding tooling as well as deal coverage. Deal Pricing roles also exist in Mexico City, Singapore and Dublin/London."
+    ],
+    "news": [
+      {
+        "date": "2026-10-21",
+        "summary": "Stripe extended Radar fees to all supported payment methods and to every Billing subscription renewal, effective 21 Oct 2026 or 22 Jan 2027 depending on notice date, at each user's contracted Radar rate.",
+        "source": "Stripe Support",
+        "url": "https://support.stripe.com/questions/updates-to-radar-for-lpms-and-billing-coverage-and-pricing-(october-2026)"
+      }
+    ],
+    "interpretation": "Inference: as Stripe sells more products to large users, deal pricing is moving from case-by-case approval to codified margin guidance and attractiveness frameworks tied to the long-range plan. Hiring a Lead plus a tooling-focused Deal Pricing role in the same quarter suggests discount governance and multi-product deal economics are being scaled. The role is commercial and negotiation-heavy, closer to strategic deal desk than list-price strategy, which matters for candidates who want to own pricing architecture.",
+    "open_questions": [
+      "How do Deal Pricing guidance and the Product Pricing team's list-price and packaging decisions interact on multi-product bundles?",
+      "Does the Lead manage people or act as a senior individual contributor to specific sales segments?"
+    ],
+    "caveat": "Based on two postings and one product-fee notice; Stripe does not publish deal-level pricing, so the interpretation about discount governance is inferred.",
+    "confidence": "Medium",
+    "linked_job_ids": [
+      "JOB-0194"
+    ],
+    "industry": "Software",
+    "analysis_status": "analyzed"
+  },
+  {
+    "id": "STR-0131",
+    "company": "Remote",
+    "business_unit": "Finance – Pricing & Monetization",
+    "baseline_date": "2026-12-09",
+    "last_updated": "2026-12-09",
+    "pricing_theme": "Cutting headline per-employee prices across EOR and Payroll in a price war, while tightening pricing governance under a new team manager.",
+    "current_model": "Per-seat monthly pricing on remote.com/pricing (read 2026-12-09): Employer of Record from $599 per employee/month (annual contracts), Global Payroll from $19 per employee/month, Contractor Management $29 and Contractor Management Plus $99 per contractor/month, Contractor of Record $325 per contractor/month, US PEO $99 per employee/month. No base platform fee and no setup fees.",
+    "posting_evidence": [
+      "Manager, Pricing & Monetization (fully remote; Europe and Americas prioritized; $58,100–$196,050; posted 2026-12-04 per job-level copies).",
+      "Owns pricing and monetization strategy 'across all products' and reports progress to the co-founders and executive team.",
+      "Player-coach: leads and develops a team of Pricing & Monetization Leads and sets quarterly and annual pricing roadmaps.",
+      "Establishes governance for pricing changes, deal desk and discount guidelines, owns certain Finance approvals, and works with Strategic Finance and FP&A so pricing assumptions flow into the financial model.",
+      "Wants SaaS and sales-led-motion experience; pricing and packaging launch experience is a plus."
+    ],
+    "news": [
+      {
+        "date": "2026-11-16",
+        "summary": "A pricing-page tracker recorded Remote cutting Global Payroll's starting price from $29 to $19 per employee per month.",
+        "source": "PricingSaaS",
+        "url": "https://pricingsaas.com/companies/remote/diffs/2026W47"
+      },
+      {
+        "date": "2026-11-01",
+        "summary": "Remote removed its 'Remote for Startups' promotion, which had given pre-seed to Series A companies 15% off EOR and Contractor Management for 12 months.",
+        "source": "PricingSaaS",
+        "url": "https://pricingsaas.com/companies/remote/diffs/2026W45"
+      },
+      {
+        "date": "2026-10-19",
+        "summary": "Remote lowered Employer of Record from $699 to $599 per employee per month and removed the Equity plan (from $39/month) from its pricing page.",
+        "source": "PricingSaaS",
+        "url": "https://pricingsaas.com/companies/remote/diffs/2026W43"
+      }
+    ],
+    "interpretation": "Inference: Remote cut its two flagship list prices (EOR by about 14%, Payroll by about 34%) within a month and dropped targeted discounts, which points to simpler, lower headline prices to compete in a crowded EOR market. With list prices lower, discount discipline and deal governance matter more for margins, which fits a manager hired to own the deal desk and discount guidelines and to report to the founders. For the candidate, the role is likely to centre on protecting realized price and packaging the expanding product set (Payroll, PEO, Contractor of Record) rather than raising list prices.",
+    "open_questions": [
+      "Were the EOR and Payroll cuts margin-neutral thanks to mix and attach, or a deliberate share grab that the new team must now defend?",
+      "How large is the existing team of Pricing & Monetization Leads, and does the manager own enterprise deal approvals or only the guidelines?",
+      "Does the Canada/Colombia eligibility hold in practice, given the 'Europe and Americas' prioritization?"
+    ],
+    "caveat": "All news comes from a third-party pricing-page tracker, whose current-plans table still showed the old Payroll price. Remote is private, so the rationale is inferred. The official ATS page did not render, so posting details come from job-board copies.",
+    "confidence": "Medium",
+    "linked_job_ids": [
+      "JOB-0197"
+    ],
+    "industry": "Software",
     "analysis_status": "analyzed"
   }
 ]
