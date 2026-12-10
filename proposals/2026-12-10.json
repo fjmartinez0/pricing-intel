@@ -1,0 +1,95 @@
+{
+  "run_date": "2026-12-10",
+  "searches_run": 69,
+  "searches_by_country": { "Canada": 22, "Colombia": 20, "United States": 22 },
+  "watchlist_checked": ["Loblaw", "Metro", "Sobeys / Empire", "Couche-Tard", "Dollarama", "Canadian Tire", "Saputo", "Molson Coors Canada", "BRP", "Belron Canada", "Procter & Gamble", "Unilever", "Nestlé", "Kimberly-Clark", "Colgate-Palmolive", "Natura &Co", "Belcorp", "Softys", "OpenAI", "Anthropic", "Databricks", "Figma", "Notion", "Cisco"],
+  "new_opportunities": [
+    {
+      "company": "Cisco", "title": "Director, Pricing Strategy and Monetization (Remote)", "business_unit": "Product Organization – Pricing team (AI portfolio)", "category": "Monetization",
+      "country": "United States", "city": "San Jose", "location_note": "Also Seattle, WA and many remote-USA locations; 100% remote USA candidates will also be considered.",
+      "work_mode": "Hybrid", "work_model": "Hybrid (100% remote USA candidates will also be considered)",
+      "salary_advertised": "$233,900 to $330,400 starting range for U.S./Canada new hires, excluding incentive compensation, equity and benefits (NYC Metro $233,900 to $380,000; Non-Metro New York and Washington $220,900 to $344,300)",
+      "employer_posting_date": "2026-12-08",
+      "official_url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Director--Pricing-Strategy-and-Monetization---Remote-_2029617",
+      "secondary_url": null, "requisition_id": "2029617",
+      "summary": "Owns pricing and monetization strategy for Cisco's AI portfolio (hardware and software): annual pricing reviews, elasticity and competitive analysis, packaging with product and sales, and scalable pricing tools.",
+      "pricing_focus": "AI portfolio pricing; subscription, consumption and perpetual models; platformization and cross-sell",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "in_scope",
+      "scope_note": "Reports to the Sr. Director of Pricing and Strategy. STR-0025 notes say this req number was dated 2026-10-27 and showed 'not accepting applications' on 2026-11-19, but it was never tracked as a job. Workday CXS (read 2026-12-10) shows startDate 2026-12-08, canApply true, and an application window closing 2027-02-22. It is a separate req from JOB-0084 (2029712).",
+      "strategy_confidence": "Medium"
+    },
+    {
+      "company": "Stanley Black & Decker", "title": "Americas Pricing Manager", "business_unit": "Tools & Outdoor – Pricing Strategy Organization (Americas: North America and Latin America)", "category": "Pricing",
+      "country": "Colombia", "city": "Medellín", "location_note": "Hiring entity per search snippet: Stanley Black & Decker Colombia Services S.A.S.",
+      "work_mode": "Unknown", "work_model": "Not stated",
+      "salary_advertised": "Not stated",
+      "employer_posting_date": null,
+      "official_url": "https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Americas-Pricing-Manager_REQ-1000052668",
+      "secondary_url": null, "requisition_id": "REQ-1000052668",
+      "summary": "Supports execution of everyday and promotional pricing strategy across the Americas for Tools & Outdoor: price-increase modeling, price-pack architecture, competitive price tracking and retail promotion effectiveness.",
+      "pricing_focus": "Tools & Outdoor everyday and promotional pricing; price increases; PPA; gross-to-net",
+      "level_band": "manager_plus", "level": null,
+      "scope_fit": "borderline",
+      "scope_note": "Pricing is clearly the core, but details come only from search-result snippets of the Workday posting. Workday HTML renders empty and CXS returns 403, so the full text, date and seniority could not be read. One aggregator snippet described it as about 25 days old, and wording such as 'supporting the Americas in executing pricing strategies, analytics and tools' suggests it may be a hands-on manager role, so confirm the level. No strategy analysis was written.",
+      "strategy_confidence": "Low"
+    },
+    {
+      "company": "Stanley Black & Decker", "title": "Sr Business Analyst - Pricing Analytics", "business_unit": "Pricing analytics (Medellín Americas business-services center)", "category": "Pricing",
+      "country": "Colombia", "city": "Medellín", "location_note": null,
+      "work_mode": "Unknown", "work_model": "Not stated on the employer page (unreadable); Workopia job-level copy says fully remote",
+      "salary_advertised": "Not stated",
+      "employer_posting_date": null,
+      "official_url": "https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Medelln-Antioquia-Colombia/Sr-Business-Analyst---Pricing-Analytics_REQ-1000049673",
+      "secondary_url": "https://workopia.io/jobs/540e6efa6eb706b085929b9a4b536179", "requisition_id": "REQ-1000049673",
+      "summary": "Links pricing, sales, finance and product stakeholders with technical teams on pricing-analytics projects: analyzes pricing and sales data, builds dashboards and templates, and gathers cross-functional requirements.",
+      "pricing_focus": "Pricing analytics and reporting",
+      "level_band": "analyst", "level": "Senior Analyst",
+      "scope_fit": "borderline",
+      "scope_note": "The title passes the analyst pricing-strict rule, but the role leans toward business-analysis and requirements work in support of the pricing team. No posting date was found, and the req number is older than REQ-1000052668, so it may be stale. Workday blocked automated reads (403/empty).",
+      "strategy_confidence": "Low"
+    }
+  ],
+  "url_updates": [
+    {
+      "id": "JOB-0186",
+      "official_url": "https://career.sonepar.com/job/Denver-Director-Pricing-CO-80223/1460337433/",
+      "requisition_id": "52928",
+      "note": "Found through the freehire /api/v1/go/ redirect and read on 2026-12-10. Sonepar careers page 'Director Pricing', brand QED, Inc., Denver, CO 80223 (can also be based in Mesa, AZ), dated Nov 24, 2026, with Apply buttons present. The responsibilities match the tracked summary: SPAs, rebates, pricing governance, margin leakage. No salary is shown, and the benefits text refers to full-time associates."
+    }
+  ],
+  "strategy_updates": [
+    {
+      "id": "STR-0025", "company": "Cisco", "business_unit": "Product pricing",
+      "pricing_theme": "Re-opening portfolio-specific pricing director seats (AI, networking, security) under one Sr. Director while AI infrastructure demand lifts product revenue but squeezes product margin.",
+      "current_model": "List prices by SKU for hardware, software subscriptions and services, sold mostly through partners at a discount; new list prices for most networking and security software and some hardware took effect in Cisco Commerce Workspace on 2026-11-07 (Splunk excluded).",
+      "industry": "Software",
+      "posting_evidence": [
+        "Req 2029617, Director, Pricing Strategy and Monetization (Remote), AI portfolio covering hardware and software. Workday startDate 2026-12-08, window closes 2027-02-22. Hybrid in San Jose or Seattle, or 100% remote in the US.",
+        "USD 233,900–330,400 starting range for U.S./Canada new hires (NYC Metro up to 380,000). Requires 12+ years (or an MBA plus 10+) in pricing strategy, revenue management or business strategy; consulting and AI SaaS/security/infrastructure backgrounds preferred.",
+        "Reports to the Sr. Director of Pricing and Strategy in the Product Organization. The mandate covers annual pricing reviews, elasticity and competitive analysis, value-based pricing for AI, scalable pricing tools, and challenging product and sales on monetization and commercialization.",
+        "Stakeholders listed are SVPs across finance, product, renewal strategy and sales. Renewals being named alongside subscription, consumption and perpetual models points to renewal pricing as part of the scope.",
+        "The same req (2029617) was dated 2026-10-27 and was 'not accepting applications' on 2026-11-19. It is live again next to JOB-0084 (req 2029712), so the AI seat appears to have been reopened rather than filled."
+      ],
+      "news": [
+        {
+          "date": "2026-11-12",
+          "summary": "Q1 FY2027 revenue was $18.5B (+24% y/y), with product revenue +32% and Networking +43%. Non-GAAP gross margin fell to 65.6% from 68.1%, and Cisco raised its FY27 expectation for AI infrastructure revenue from hyperscalers to $9B, more than double FY26, along with raising full-year guidance to $74.8–75.8B.",
+          "source": "Cisco (Form 8-K Exhibit 99.1 earnings release)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000858877/000085887726000170/exhibit991pressrelease-q1f.htm"
+        }
+      ],
+      "interpretation": "Cisco is growing fast on AI-driven networking demand, but product gross margin is falling (non-GAAP total GM down about 2.5 points year on year), so pricing has to recover margin on a mix that is shifting toward hyperscaler AI hardware. Reopening a dedicated AI-portfolio pricing director in December, next to the networking and security directors, suggests (inference) that Cisco wants a separate monetization playbook for AI offerings rather than folding them into existing networking price books. The mandate to 'challenge product and sales' and the explicit renewals stakeholder suggest the job is as much about price realization and attach (subscriptions, renewals, cross-sell) as about setting list prices. Because the req closed once and has now reopened, a candidate should expect a team still defining its scope and should probe what happened to the first search.",
+      "open_questions": [
+        "Why did req 2029617 close in November and reopen in December: a failed search, a re-scoped mandate, or budget timing?",
+        "How will AI products be priced: consumption-based, hardware-plus-subscription bundles, or enterprise agreements, and who owns hyperscaler deal pricing versus list pricing?",
+        "How much of the product gross-margin decline is mix (hyperscaler AI hardware) versus price, and is margin recovery an explicit KPI for this role?"
+      ],
+      "caveat": "Posting details come from Cisco's Workday CXS read today. The margin figures are total non-GAAP gross margin from the earnings release, which does not break out pricing effects. Links between the hiring and the margin trend are inferences.",
+      "confidence": "Medium",
+      "linked_job_refs": ["JOB-0025", "JOB-0084", "new:0"]
+    }
+  ],
+  "people": [],
+  "notes": "Main finds: Cisco reopened its AI-portfolio pricing Director req 2029617 (Workday startDate 2026-12-08, canApply), and two Stanley Black & Decker Medellín pricing roles were found on Workday (Americas Pricing Manager REQ-1000052668 and Sr Business Analyst - Pricing Analytics REQ-1000049673; both borderline because Workday blocked reading the full text and dates). Task 2: Sonepar JOB-0186 now has its official career.sonepar.com URL (req 52928); Duravent (JOB-0168) and Salesforce (JOB-0189) are still unresolved. Not proposed: Belron 'Chef.fe, gestion de prix / Pricing Manager' (Jobillico 17335139, Dec 3, a retitle of tracked JOB-0045; consider adding it as a title alias). Collibra 'Pricing Manager' R1326/R1327 (Sales Ops body). Collectors Director PMM (Monetization) (product marketing). Mondelēz RGM Manager COL/Caricam (Aug, expired). Kellanova RGM Head Bogotá (Feb, not on its ATS). Spring Health, ExtraHop and Databricks pricing roles (Greenhouse 404). Quorum Director Pricing Strategy (~6 months old). Generous Brands Director RGM (closed). Intuit Principal Monetization (archived; JOB-0053 not reposted). P&WC Manager Pricing & Lifecycle (req 01892400, off the employer feed). Canadian Tire Sr Pricing Analyst (removed July). ORBCOMM Director of Pricing (May, aggregators only). Essity RM Lead Medellín (aggregators only). Hilton RM Bogotá (404). Group-4 Colombia CPG careers sites do not render, so they were checked by search. Couche-Tard said on its Q2 call that it is reviewing Canadian pricing architecture and cutting promotions (MoneySense), but no pricing job was found."
+}
